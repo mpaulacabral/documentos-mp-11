@@ -143,13 +143,31 @@
 </div>
 
 <nav>
-  <a href="#funil">Funil</a>
+  <div class="nav-item">
+    <a href="#funil">Funil ▾</a>
+    <div class="dropdown">
+      <a href="#funil">Etapas do funil</a>
+      <a href="#funil-modelo">Papel da pré-venda</a>
+    </div>
+  </div>
+
+  <div class="nav-item">
+    <a href="#regras">Regras de Propriedade ▾</a>
+    <div class="dropdown">
+      <a href="#regras-principios">Princípios e definições</a>
+      <a href="#regras-propriedade">Propriedade e reserva</a>
+      <a href="#regras-devolucao">Pool, nutrição e quarentena</a>
+      <a href="#regras-inbound">Inbound e SLA</a>
+      <a href="#regras-conflitos">Conflitos e crédito</a>
+    </div>
+  </div>
 
   <div class="nav-item">
     <a href="#icp">ICP ▾</a>
     <div class="dropdown">
       <a href="#icp-empresa">Empresa</a>
       <a href="#icp-projeto">Projeto</a>
+      <a href="#icp-filtro">Filtro de perfil e prioridade</a>
       <a href="#icp-plataforma">Plataforma: Revit/IFC vs. CAD 2D</a>
     </div>
   </div>
@@ -159,11 +177,11 @@
   <div class="nav-item">
     <a href="#cadencia">Cadência ▾</a>
     <div class="dropdown">
-      <a href="#cadencia-outbound">Outbound Padrão</a>
+      <a href="#cadencia-outbound">Prospecção ativa: 4 cenários</a>
       <a href="#cadencia-inbound">Inbound - Indicação / Levantada de Mão / Educação</a>
       <a href="#cadencia-passiva">Prospecção Passiva - Lead Score / Eventos / Reaberturas</a>
-      <a href="#cadencia-alternativo">Outbound Alternativo - Sem LinkedIn / Apollo</a>
-      <a href="#cadencia-ecossistema">Ecossistema</a>
+      <a href="#cadencia-alternativo">Guia de descoberta de contatos</a>
+      <a href="#cadencia-ecossistema">Listas semanais</a>
     </div>
   </div>
 
@@ -171,9 +189,14 @@
   <a href="#escalada">Escalada</a>
 
   <div class="nav-item">
-    <a href="#pitch">Pitch ▾</a>
+    <a href="#pitch">Pitches ▾</a>
     <div class="dropdown">
-      <a href="#pitch-cargos">Pitches por Cargo</a>
+      <a href="#pitch-estrutura">Como montar (AIDA)</a>
+      <a href="#pitch-personas">Personas</a>
+      <a href="#pitch-mercado">Ajuste por mercado</a>
+      <a href="#pitch-cargos">Com gancho de empreendimento</a>
+      <a href="#pitch-fria">Prospecção fria</a>
+      <a href="#pitch-checklist">Checklist e refino</a>
     </div>
   </div>
   <div class="nav-item">
@@ -210,17 +233,10 @@
   <div class="nav-item">
     <a href="#objecoes">Objeções ▾</a>
     <div class="dropdown">
-      <a href="#obj-concorrente">Concorrente</a>
-      <a href="#obj-internalizacao">Internalização</a>
-      <a href="#obj-perfil-empresa">Perfil de Empresa</a>
-      <a href="#obj-decisorio">Processo Decisório</a>
-      <a href="#obj-interno">Processo Interno</a>
-      <a href="#obj-projetistas">Projetistas</a>
-      <a href="#obj-timing-projeto">Timing de Projeto</a>
-      <a href="#obj-timing-pessoal">Timing Pessoal</a>
-      <a href="#obj-cad-bim">Transição CAD → BIM</a>
-      <a href="#obj-valores">Valores</a>
-      <a href="#obj-qualidade">Qualidade Otus</a>
+      <a href="#obj-contorno">Passo a passo para contornar</a>
+      <a href="#obj-agendamento">Objeções caso a caso</a>
+      <a href="#obj-internalizacao">Fazemos internamente</a>
+      <a href="#obj-provas">Banco de provas</a>
     </div>
   </div>
 
@@ -258,34 +274,149 @@
 
 <!-- ===================== 1. FUNIL PIPEDRIVE ===================== -->
 <h2 class="section-title" id="funil">Etapas do Funil - Pipedrive</h2>
+<p style="font-size:13px; margin-bottom:10px;">O funil de Novos Clientes tem 10 etapas. A pré-venda cuida das cinco primeiras e passa o negócio ao vendedor quando o lead comparece à reunião de descoberta. Cada etapa só avança quando o gatilho de saída acontece. A probabilidade no Pipedrive é zero até a Descoberta agendada e sobe de 18% (Reunião de descoberta) a 95% (Fechamento).</p>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">Etapa</th><th style="padding:9px 12px; text-align:left;">Objetivo</th><th style="padding:9px 12px; text-align:left;">Avança quando</th><th style="padding:9px 12px; text-align:left;">Prazo no Pipe</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">1. Entrada</td><td style="padding:8px 12px; vertical-align:top;">Guardar os leads prontos para prospecção ou para atendimento depois de uma levantada de mão</td><td style="padding:8px 12px; vertical-align:top;">A pré-venda vai fazer a primeira tentativa. O negócio muda de etapa antes da primeira atividade</td><td style="padding:8px 12px; vertical-align:top;">1 dia</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">2. Prospecção</td><td style="padding:8px 12px; vertical-align:top;">Buscar contato com o lead</td><td style="padding:8px 12px; vertical-align:top;">Um decisor ou influenciador direto da incorporadora responde por e-mail, ligação, WhatsApp ou LinkedIn. Secretária ou setor fora da jornada de compra não conta</td><td style="padding:8px 12px; vertical-align:top;">15 dias</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">3. Conexão</td><td style="padding:8px 12px; vertical-align:top;">Mapear o cenário: ICP pela pesquisa, se trabalha em BIM e se a coordenação é interna ou externa</td><td style="padding:8px 12px; vertical-align:top;">O lead está no ICP e essas informações são conhecidas</td><td style="padding:8px 12px; vertical-align:top;">7 dias</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">4. Qualificado</td><td style="padding:8px 12px; vertical-align:top;">Gerar valor, tirar dúvidas, mostrar como a Otus resolve os desafios do lead e agendar</td><td style="padding:8px 12px; vertical-align:top;">A reunião de descoberta (45 minutos) é agendada</td><td style="padding:8px 12px; vertical-align:top;">7 dias</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">5. Descoberta agendada</td><td style="padding:8px 12px; vertical-align:top;">Manter os leads com horário marcado e garantir que compareçam</td><td style="padding:8px 12px; vertical-align:top;">O lead e seus convidados comparecem à reunião</td><td style="padding:8px 12px; vertical-align:top;">7 dias</td></tr>
+  </tbody>
+</table>
+<h4 class="mini">Do vendedor em diante</h4>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">Etapa</th><th style="padding:9px 12px; text-align:left;">Avança quando</th><th style="padding:9px 12px; text-align:left;">Prazo · probabilidade</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">6. Reunião de descoberta</td><td style="padding:8px 12px; vertical-align:top;">O lead envia o projeto para cotação</td><td style="padding:8px 12px; vertical-align:top;">7 dias · 18%</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">7. Elaboração de proposta</td><td style="padding:8px 12px; vertical-align:top;">A proposta é apresentada ou enviada</td><td style="padding:8px 12px; vertical-align:top;">3 dias · 20%</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">8. Proposta</td><td style="padding:8px 12px; vertical-align:top;">O lead faz contraproposta de valor ou escopo, ou pede readequações</td><td style="padding:8px 12px; vertical-align:top;">14 dias · 23%</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">9. Negociação</td><td style="padding:8px 12px; vertical-align:top;">O lead formaliza o aceite de preço, pagamento, escopo e data de início</td><td style="padding:8px 12px; vertical-align:top;">14 dias · 55%</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">10. Fechamento</td><td style="padding:8px 12px; vertical-align:top;">O cliente assina o contrato e o negócio é marcado como Ganho (status final, não etapa)</td><td style="padding:8px 12px; vertical-align:top;">20 dias · 95%</td></tr>
+  </tbody>
+</table>
+<h3 class="sub" id="funil-modelo">O Papel da Pré-venda: Levar o Lead à Reunião</h3>
+<p style="font-size:13px; margin-bottom:10px;">A pré-venda não mapeia todo o gerenciamento de projetos do cliente antes de agendar. O objetivo único é levar o lead à reunião, e o diagnóstico fica com o vendedor. Para um cliente entrar no fundo do funil, três fatores precisam estar alinhados:</p>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">Fator</th><th style="padding:9px 12px; text-align:left;">O que significa</th><th style="padding:9px 12px; text-align:left;">Quem verifica</th><th style="padding:9px 12px; text-align:left;">Quando</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">ICP</td><td style="padding:8px 12px; vertical-align:top;">Empresa no perfil: porte da obra, padrão, volume</td><td style="padding:8px 12px; vertical-align:top;">Pré-venda</td><td style="padding:8px 12px; vertical-align:top;">Pesquisa prévia, antes do contato</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Consciência do problema</td><td style="padding:8px 12px; vertical-align:top;">O cliente reconhece um ponto de melhoria, ou passa a reconhecer na conversa</td><td style="padding:8px 12px; vertical-align:top;">Pré-venda</td><td style="padding:8px 12px; vertical-align:top;">Conversa de pré-vendas</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Timing</td><td style="padding:8px 12px; vertical-align:top;">Ter projeto em que a Otus possa entrar, desde o início ou num ciclo isolado de compatibilização</td><td style="padding:8px 12px; vertical-align:top;">Vendedor</td><td style="padding:8px 12px; vertical-align:top;">Reunião de descoberta</td></tr>
+  </tbody>
+</table>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;"><strong>Duas perguntas de qualificação:</strong> "Vocês trabalham os projetos em BIM?" (se não, desqualifica) e "A coordenação, o gerenciamento e a compatibilização de projetos vocês fazem internamente ou contratam fora? Com quem?"</li>
+  <li style="margin-bottom:6px;"><strong>Geração de valor:</strong> mostrar onde a Otus ajuda empresas de perfil parecido, com resultado e um material de prova (case, relatório, one-page).</li>
+  <li style="margin-bottom:6px;"><strong>Contorno de objeção:</strong> o objetivo é conquistar a reunião, não vencer a discussão. A pré-venda não discute preço nem escopo.</li>
+  <li style="margin-bottom:6px;"><strong>Saída:</strong> reunião agendada e repasse curto no Pipedrive: hipótese da conta, BIM, coordenação interna ou externa, ponto de melhoria citado, objeção levantada e gancho prometido.</li>
+  <li style="margin-bottom:6px;"><strong>Se não agendar:</strong> a pré-venda continua dona da conta e segue o destino do motivo de perda (veja <a href="#regras">Regras de Engajamento</a>).</li>
+</ul>
 
-<div class="funil">
-  <div class="funil-etapa">
-    <span class="titulo">Entrada</span>
-    <p class="obj">Manter leads prontos para serem prospectados ou atendidos após levantada de mão.</p>
-    <span class="gatilho">Iniciar tentativas de contato</span>
-  </div>
-  <div class="funil-etapa">
-    <span class="titulo">Prospecção</span>
-    <p class="obj">Buscar contato com o Lead.</p>
-    <span class="gatilho">Houve resposta de decisor ou influenciador direto por qualquer canal. Não passar para frente se retorno veio de secretária ou áreas sem influência.</span>
-  </div>
-  <div class="funil-etapa">
-    <span class="titulo">Conexão</span>
-    <p class="obj">Mapear o cenário do lead, aplicando o filtro de qualificação.</p>
-    <span class="gatilho">Ser qualificado: enquadra no ICP e todas as informações da ficha de pré-vendas são conhecidas.</span>
-  </div>
-  <div class="funil-etapa">
-    <span class="titulo">Qualificado</span>
-    <p class="obj">Diferenciar dos demais leads em conexão. Buscar agendar reunião de descoberta, esclarecer dúvidas e gerar valor.</p>
-    <span class="gatilho">Agendamento: lead tem projeto para contratação em até 90 dias, ficha completa e agendou reunião de descoberta.</span>
-  </div>
-  <div class="funil-etapa">
-    <span class="titulo">Descoberta Agendada</span>
-    <p class="obj">Manter leads com horário agendado e garantir a presença na reunião de descoberta.</p>
-    <span class="gatilho">Presença na reunião: lead e convidados compareceram.</span>
-  </div>
+<!-- ===================== REGRAS DE ENGAJAMENTO ===================== -->
+<h2 class="section-title" id="regras">Regras de Engajamento e Propriedade de Contas</h2>
+<p style="font-size:13px; margin-bottom:10px;">Definem quem é dono de cada conta no Pipedrive, como a pré-venda reserva contas, quando uma conta volta para o pool e como o inbound é distribuído.</p>
+<h3 class="sub" id="regras-principios">Princípios e Definições</h3>
+<div class="steps">
+  <div class="step"><div class="step-num">1</div><div class="step-body"><strong>Uma conta, um dono.</strong> A propriedade é da empresa ou do grupo econômico, não do contato nem do negócio.</div></div>
+  <div class="step"><div class="step-num">2</div><div class="step-body"><strong>O Pipedrive é a única verdade.</strong> O que não está registrado no CRM não vale para reserva nem para desempate.</div></div>
+  <div class="step"><div class="step-num">3</div><div class="step-body"><strong>Use ou perca.</strong> Conta reservada sem atividade válida volta para o pool.</div></div>
+  <div class="step"><div class="step-num">4</div><div class="step-body"><strong>Inbound por rodízio,</strong> com regras públicas e revisão mensal de quantidade e qualidade.</div></div>
+  <div class="step"><div class="step-num">5</div><div class="step-body"><strong>Autonomia no outbound.</strong> Qualquer pré-venda monta listas e prospecta contas livres do pool, dentro do seu limite de reservas.</div></div>
+  <div class="step"><div class="step-num">6</div><div class="step-body"><strong>Regra descumprida não gera crédito.</strong> A comissão fica com quem deveria ser o dono da conta.</div></div>
+  <div class="step"><div class="step-num">7</div><div class="step-body"><strong>A experiência do cliente vem antes da regra.</strong> Quando seguir a regra prejudicaria o cliente, prevalece o bom senso, e o caso vai ao coordenador.</div></div>
+  <div class="step"><div class="step-num">8</div><div class="step-body"><strong>Caso não previsto, o coordenador decide.</strong> A decisão é registrada e passa a valer como regra.</div></div>
 </div>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">Termo</th><th style="padding:9px 12px; text-align:left;">O que significa</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Conta</td><td style="padding:8px 12px; vertical-align:top;">A empresa ou o grupo econômico. Filiais, cidades, SPEs e empresas do mesmo grupo são uma conta só. Contatos e negócios diferentes não criam uma nova conta</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Reserva</td><td style="padding:8px 12px; vertical-align:top;">Negócio aberto no funil Novos Clientes, de Entrada a Descoberta agendada, em nome da pré-venda. Atividade em conta sem negócio aberto não reserva a conta</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Pool</td><td style="padding:8px 12px; vertical-align:top;">Contas livres: sem negócio aberto em Novos Clientes, fora de nutrição e de quarentena, que não são clientes ativos nem estão bloqueadas</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Atividade válida</td><td style="padding:8px 12px; vertical-align:top;">Ligação, e-mail, mensagem de LinkedIn ou WhatsApp ou reunião feita pelo dono da conta, concluída e vinculada ao negócio. Atividade só agendada, tarefa interna, nota e automação de marketing não contam</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Inbound</td><td style="padding:8px 12px; vertical-align:top;">Canais de marketing (Lead Score, Levantada de mão, Levantada de mão Ecossistema) e Indicações</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Outbound</td><td style="padding:8px 12px; vertical-align:top;">Outbound - Inteligência comercial e Prospecção Ecossistema</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Nutrição</td><td style="padding:8px 12px; vertical-align:top;">Período após uma perda em que a conta continua com quem a trabalhava, que mantém contato até o projeto retomar</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Quarentena</td><td style="padding:8px 12px; vertical-align:top;">Período após uma perda em que nenhuma pré-venda reserva ou prospecta a conta. Na de 90 dias, quem nutre é o marketing; na de 180 dias, o dono anterior. Depois, a conta volta ao pool</td></tr>
+  </tbody>
+</table>
+<h3 class="sub" id="regras-propriedade">Propriedade e Reserva de Contas</h3>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;"><strong>Até Descoberta agendada:</strong> o dono é a pré-venda, proprietária do negócio e da organização.</li>
+  <li style="margin-bottom:6px;"><strong>Da Reunião de descoberta em diante:</strong> o vendedor vira proprietário do negócio. A conta segue bloqueada para as outras pré-vendas até o negócio ser ganho ou perdido. O campo Pré-vendas guarda quem gerou a reunião.</li>
+  <li style="margin-bottom:6px;"><strong>Negócio perdido com o vendedor:</strong> ele decide se mantém a conta em nutrição (sem prazo). Se não mantiver, a conta vai para o pool aberto, salvo nos motivos de quarentena ou bloqueio.</li>
+  <li style="margin-bottom:6px;"><strong>Cliente ativo</strong> nunca é abordado pela pré-venda.</li>
+  <li style="margin-bottom:6px;"><strong>Um negócio de prospecção por conta:</strong> não se abre um segundo negócio de topo de funil para conta com negócio aberto, inclusive em outra empresa do mesmo grupo. Nova obra da mesma conta é tratada pelo dono.</li>
+  <li style="margin-bottom:6px;"><strong>Grupo econômico:</strong> as organizações do mesmo grupo ficam vinculadas como relacionadas no Pipedrive. Reservar uma reserva o grupo todo.</li>
+  <li style="margin-bottom:6px;"><strong>Cliente procurou outra pré-venda</strong> por iniciativa própria: a conta passa para quem foi procurado. O contato precisa estar registrado no Pipedrive, e o antigo dono passa o contexto numa nota na organização.</li>
+</ul>
+<h4 class="mini">Reserva avulsa (conta fora de lista)</h4>
+<div class="steps">
+  <div class="step"><div class="step-num">1</div><div class="step-body">Antes do primeiro contato, busque a organização e o grupo no Pipedrive e confira se há negócio aberto, nutrição, quarentena ou bloqueio.</div></div>
+  <div class="step"><div class="step-num">2</div><div class="step-body">Se a conta está livre ou não existe no Pipedrive, crie o negócio no funil Novos Clientes no seu nome e se coloque como proprietária da organização. A reserva vale a partir desse registro.</div></div>
+  <div class="step"><div class="step-num">3</div><div class="step-body">Se a conta tem dono, não aborde. Com motivo forte (por exemplo, conhece o decisor), combine com o dono ou leve ao coordenador.</div></div>
+</div>
+<div class="atencao"><strong>Limites:</strong> até 100 contas reservadas ao mesmo tempo (contas em nutrição não entram). Para reservar acima disso, devolva contas ao pool primeiro. A primeira atividade válida precisa acontecer em até 5 dias úteis após a reserva; sem isso, a reserva cai. Uma conta de lista só fica reservada quando é importada no Pipedrive no seu nome.</div>
+<h3 class="sub" id="regras-devolucao">Devolução ao Pool, Nutrição e Quarentena</h3>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">Situação</th><th style="padding:9px 12px; text-align:left;">O que acontece</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Reserva sem primeira atividade válida em 5 dias úteis</td><td style="padding:8px 12px; vertical-align:top;">Volta ao pool</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Reserva sem atividade válida há 60 dias</td><td style="padding:8px 12px; vertical-align:top;">Volta ao pool</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Perdido pela pré-venda por timing</td><td style="padding:8px 12px; vertical-align:top;">Nutrição com a mesma pré-venda</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Perdido pela pré-venda sem resposta: tentativas esgotadas, contato inexistente ou parou de responder</td><td style="padding:8px 12px; vertical-align:top;">Quarentena de 90 dias com nutrição pelo marketing (a pré-venda não agenda atividades); depois pool</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Perdido para concorrente (em qualquer etapa), Não acredita no ROI, Quer fazer internamente, Projeto cancelado ou Recusado/despriorizado pela Otus</td><td style="padding:8px 12px; vertical-align:top;">Quarentena de 180 dias com nutrição pelo dono anterior; depois pool</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Perdido com o vendedor, exceto pelos motivos de quarentena de 180 dias ou de bloqueio</td><td style="padding:8px 12px; vertical-align:top;">Nutrição com o vendedor, se ele decidir; senão, pool aberto</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Perdido por Fora do ICP ou Não atuará em BIM, ou organização com etiqueta Blacklist</td><td style="padding:8px 12px; vertical-align:top;">Não volta ao pool; só reabre com aval do coordenador</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Perdido por Lead duplicado</td><td style="padding:8px 12px; vertical-align:top;">Só encerra o negócio duplicado; a conta segue com o negócio original</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Inbound sem primeiro contato no SLA</td><td style="padding:8px 12px; vertical-align:top;">Passa para a outra pré-venda</td></tr>
+  </tbody>
+</table>
+<h4 class="mini">Como devolver uma conta ao pool</h4>
+<div class="steps">
+  <div class="step"><div class="step-num">1</div><div class="step-body">Registre uma nota na organização com o contexto: quem foi abordado, o que foi tentado e por que a conta está saindo.</div></div>
+  <div class="step"><div class="step-num">2</div><div class="step-body">Marque o negócio como perdido com o motivo correto. O motivo define o destino: pool, nutrição ou quarentena.</div></div>
+  <div class="step"><div class="step-num">3</div><div class="step-body">Limpe as atividades futuras do negócio. Na nutrição, fica só a próxima atividade, agendada para a data de retomada.</div></div>
+  <div class="step"><div class="step-num">4</div><div class="step-body">Transfira a organização para o coordenador. Na nutrição, a organização continua com você.</div></div>
+</div>
+<div class="obs"><strong>Conta livre</strong> é a que não tem negócio aberto em Novos Clientes, tem a organização com o coordenador e cujo motivo e data do último negócio perdido não a deixam em quarentena ou bloqueio.</div>
+<h4 class="mini">Regras da nutrição</h4>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;">Nutrição da pré-venda: dura 90 dias a partir da perda.</li>
+  <li style="margin-bottom:6px;">Se o cliente informou quando o projeto retoma, a nutrição vai até 30 dias depois dessa data, com teto de 180 dias.</li>
+  <li style="margin-bottom:6px;">Registre pelo menos uma atividade válida a cada 45 dias. Sem isso, a conta volta ao pool antes do prazo.</li>
+  <li style="margin-bottom:6px;">Ao fim da nutrição, reabra o negócio ou a conta vai para o pool aberto.</li>
+  <li style="margin-bottom:6px;">Na quarentena de 180 dias, o dono anterior mantém contato leve (conteúdo, convites), registrado na organização e sem abrir negócio. Esse contato não encurta a quarentena. Se o cliente demonstrar interesse, o dono anterior reabre o negócio.</li>
+</ul>
+<h3 class="sub" id="regras-inbound">Inbound: Distribuição e SLA</h3>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;">Todo lead inbound tem dono definido no mesmo dia e recebe o primeiro contato em até <strong>2 horas úteis</strong> (o ideal é na hora). Passou disso, vai para a outra pré-venda e conta como a vez de quem perdeu.</li>
+  <li style="margin-bottom:6px;"><strong>Exceção do vendedor:</strong> ele fica com o lead quando há relação direta com o contato ou indicação da diretoria, e registra o negócio no Pipedrive no mesmo dia.</li>
+  <li style="margin-bottom:6px;"><strong>Conta com dono:</strong> o lead vai para o dono e não conta como a vez dele no rodízio.</li>
+  <li style="margin-bottom:6px;"><strong>Rodízio alternado</strong> entre as pré-vendas, registrado em ordem. Se a pré-venda da vez está ausente, o lead vai para a outra e a vez fica guardada.</li>
+  <li style="margin-bottom:6px;"><strong>Recesso e fora do horário:</strong> o lead segue a vez do rodízio, e o SLA conta a partir do próximo período útil.</li>
+  <li style="margin-bottom:6px;"><strong>Lead de evento</strong> só tem dono depois de registrado no Pipedrive, até o dia útil seguinte ao evento. Se levantar a mão antes do registro, segue o rodízio.</li>
+  <li style="margin-bottom:6px;"><strong>Registro da indicação:</strong> Canal de origem = Indicações e Sub origem = nome comercial da empresa que indicou.</li>
+  <li style="margin-bottom:6px;"><strong>Revisão mensal</strong> na primeira reunião semanal do mês: quantidade e qualidade dos leads de cada pré-venda. Desequilíbrio grande é compensado no mês seguinte.</li>
+</ul>
+<h3 class="sub" id="regras-conflitos">Conflitos e Crédito</h3>
+<ol style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;">Vale o registro mais antigo no Pipedrive com atividade válida. Conversa fora do CRM não conta. Se duas pré-vendas tocaram a mesma conta, fica quem registrou primeiro; a outra passa o contexto numa nota e sai.</li>
+  <li style="margin-bottom:6px;">O crédito da reunião (para comissão) é do dono da conta na data em que a reunião foi agendada.</li>
+  <li style="margin-bottom:6px;">Venda após nutrição do vendedor: se a venda acontecer em até 1 ano da data do agendamento original, o crédito de pré-vendas é de quem agendou.</li>
+  <li style="margin-bottom:6px;">Regra descumprida: reunião ou venda que vier de conta trabalhada fora destas regras tem a comissão transferida para quem deveria ser o dono.</li>
+</ol>
 
 <!-- ===================== 2. ICP ===================== -->
 <h2 class="section-title" id="icp">ICP - Perfil de Cliente Ideal</h2>
@@ -328,6 +459,34 @@
   <tr><td><strong>Disponibilidade de prazos</strong></td><td>Cronograma prevendo ciclos de compatibilização</td><td>Projeto "em cima da hora", sem espaço para revisão</td></tr>
   <tr><td><strong>Risco percebido</strong></td><td>Cliente já identificou problemas em obras anteriores</td><td>Acredita que não há risco, não vê necessidade</td></tr>
 </table>
+
+<h3 class="sub" id="icp-filtro">Filtro de Perfil e Prioridade de Contas</h3>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Quem a Otus atende, em ordem de preferência:</strong> 1) incorporadora que também constrói, porque sente todas as dores de um projeto mal feito; 2) só incorporadora, que sente tudo menos a execução; 3) só construtora, que sente apenas o retrabalho de obra. Na conversa, a Otus chama os clientes de incorporadoras.</p>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">Critério</th><th style="padding:9px 12px; text-align:left;">Regra</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Porte por área construída</td><td style="padding:8px 12px; vertical-align:top;">Grande: acima de 30 mil m². Médio: de 10 mil a 30 mil m². Pequeno: abaixo de 10 mil m². Abaixo de 5 mil m², não levar para descoberta; entre 5 e 10 mil m², quem decide é o gerente (há ticket mínimo)</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">BIM</td><td style="padding:8px 12px; vertical-align:top;">Requisito. Se os projetistas não trabalham em BIM, a Otus pode indicar parceiros que trabalham</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Tipo de obra</td><td style="padding:8px 12px; vertical-align:top;">Ultraespecializada em edifícios verticais. Recusa indústria, estádio e ginásio, obra pública, infraestrutura, urbanismo e área externa, casas e loteamento. Shopping só quando integrado ao prédio (shopping embaixo e residencial em cima)</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Prazo</td><td style="padding:8px 12px; vertical-align:top;">Projeto com prazo adequado para o desenvolvimento</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Ticket</td><td style="padding:8px 12px; vertical-align:top;">Projeto mínimo de R$ 100 mil (referência interna; a pré-venda nunca fala valores com o lead)</td></tr>
+  </tbody>
+</table>
+<div class="obs">Exceções (casas, pagamento em 24 meses) são abertas pela liderança quando falta pipeline, nunca pela pré-venda. Florianópolis é a praça mais importante: a Otus atende quase todas as grandes incorporadoras da cidade. O litoral norte de SC e o litoral do Paraná estão crescendo, e quem constrói lá são incorporadoras de Itajaí, Blumenau e Joinville. Prospecte Joinville pelo menos uma vez por ano. Empresas de shopping que estão incorporando prédios são boas para prospectar.</div>
+<h4 class="mini">Prioridade das contas nas listas semanais</h4>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">Tier</th><th style="padding:9px 12px; text-align:left;">Critério</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">A</td><td style="padding:8px 12px; vertical-align:top;">ICP completo e Sócio, Diretor ou Gerente com WhatsApp</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">B</td><td style="padding:8px 12px; vertical-align:top;">ICP completo, mas só Coordenador com WhatsApp; ou decisor estratégico com WhatsApp e ICP incompleto</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">C</td><td style="padding:8px 12px; vertical-align:top;">Demais contas com algum contato com telefone: ICP abaixo do ideal, cargo desconhecido ou nenhum decisor com WhatsApp</td></tr>
+  </tbody>
+</table>
+<p style="font-size:13px; margin-bottom:10px;">ICP completo: incorporadora (ou incorporadora e construtora), padrão médio-alto ou superior, e obras acima de 10 mil m² ou 1 a 2 projetos por ano. Construtoras puras e empresas sem tipo cadastrado podem ser B ou C, nunca A.</p>
 
 <h3 class="sub" id="icp-plataforma">Qualificação de Plataforma - Revit/IFC vs. CAD 2D</h3>
 <p>O critério "Plataforma" da tabela acima precisa de cuidado na hora de qualificar - nem todo cliente "fora de BIM" está fora do ICP.</p>
@@ -422,23 +581,141 @@ Se puder me ligar ou me mandar esses dados aqui, consigo te dar um retorno rapid
 <!-- ===================== 11. MOTIVOS DE PERDA ===================== -->
 <h2 class="section-title" id="cadencia">Fluxo de Cadência</h2>
 
-<h3 class="sub" id="cadencia-outbound">Outbound Padrão</h3>
-<table>
-  <tr><th>Dia</th><th>Contato</th><th>Canal</th><th>Objetivo / Mensagem</th></tr>
-  <tr><td>1</td><td>-</td><td>LinkedIn</td><td>Enviar conexão + estudo do perfil</td></tr>
-  <tr><td>2</td><td>1ª Tentativa</td><td>LinkedIn</td><td>Reagir ao post</td></tr>
-  <tr><td>2</td><td>2ª Tentativa</td><td>WhatsApp (se tiver)</td><td>Whats 1 - buscar resposta puxando qualificação</td></tr>
-  <tr><td>3</td><td>3ª Tentativa</td><td>E-mail</td><td>E-mail 1 - explicar o que fazemos, como ajudamos e convidar para ligação</td></tr>
-  <tr><td>4</td><td>4ª Tentativa</td><td>LinkedIn</td><td>Mensagem LinkedIn 1 - buscar resposta puxando qualificação</td></tr>
-  <tr><td>6</td><td>5ª Tentativa</td><td>WhatsApp (se tiver)</td><td>Whats 2 - nutrição com conteúdo (case ou convite)</td></tr>
-  <tr><td>7</td><td>6ª Tentativa</td><td>E-mail</td><td>E-mail 2 - nutrição com conteúdo (case ou convite)</td></tr>
-  <tr><td>10</td><td>7ª Tentativa</td><td>LinkedIn</td><td>Mensagem LinkedIn 2 - nutrição com conteúdo (case ou convite)</td></tr>
-  <tr><td>11</td><td>8ª Tentativa</td><td>E-mail</td><td>E-mail 3 - contextualizar email anterior e questionar pergunta de qualificação</td></tr>
-  <tr><td>15</td><td>9ª Tentativa</td><td>WhatsApp (se tiver)</td><td>Whats 3 - mensagem transparente perguntando se faz sentido</td></tr>
-  <tr><td>15</td><td>10ª Tentativa</td><td>LinkedIn</td><td>Reagir ao post</td></tr>
-  <tr><td>18</td><td>11ª Tentativa</td><td>E-mail</td><td>E-mail 4 - break off com portfólio</td></tr>
+<h3 class="sub" id="cadencia-outbound">Prospecção Ativa: 4 Cenários de Cadência</h3>
+<p style="font-size:13px; margin-bottom:10px;">Cada conta prospectada entra em uma de 4 cadências, definidas por duas perguntas: a empresa é madura digitalmente? Já temos ela no Pipedrive? Todas duram 20 dias corridos (D1 a D20) e terminam em reunião de descoberta agendada (45 minutos) ou encerramento com motivo registrado. D1 é a segunda-feira em que a lista entra; o último toque cai no D19, sexta da 3ª semana. Sábado e domingo não têm toque. Feriado ou lista fora da segunda: o toque vai para o próximo dia útil e os seguintes andam junto.</p>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;"></th><th style="padding:9px 12px; text-align:left;">Sem cadastro no CRM</th><th style="padding:9px 12px; text-align:left;">Com cadastro no CRM</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Madura digitalmente</td><td style="padding:8px 12px; vertical-align:top;">Cenário 1: 10 toques, abre por LinkedIn e e-mail</td><td style="padding:8px 12px; vertical-align:top;">Cenário 2: 10 toques, abre por WhatsApp retomando o histórico</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Imatura digitalmente</td><td style="padding:8px 12px; vertical-align:top;">Cenário 4: 8 toques, os 3 primeiros dias para descobrir quem decide</td><td style="padding:8px 12px; vertical-align:top;">Cenário 3: 8 toques em telefone e WhatsApp, validando o dado do CRM</td></tr>
+  </tbody>
 </table>
-<div class="cadencia-perdido">PERDIDO após 11ª tentativa sem resposta</div>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;"><strong>Madura digitalmente:</strong> a persona tática ou a estratégica aparece no LinkedIn e existe e-mail ou celular direto no Apollo. Se só aparecem canais gerais (telefone fixo, contato@, Instagram), a conta é imatura. Na dúvida, vale o que a busca encontrou no D0, não o porte da empresa.</li>
+  <li style="margin-bottom:6px;"><strong>Com cadastro no CRM:</strong> a organização já existe no Pipedrive com pelo menos uma pessoa cadastrada de prospecções anteriores.</li>
+  <li style="margin-bottom:6px;"><strong>Contato principal:</strong> persona tática (coordenação ou gerência de projetos ou engenharia). A persona estratégica (diretoria, sócios) recebe toques de apoio em paralelo, nunca a mesma mensagem no mesmo dia.</li>
+</ul>
+<h4 class="mini">Regras gerais dos 4 cenários</h4>
+<p style="font-size:13px; margin-bottom:10px;"><strong>D0, preparação da conta:</strong></p>
+<ol style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;">Confirmar o cenário da conta.</li>
+  <li style="margin-bottom:6px;">Definir o contato principal (tático) e até 2 contatos de apoio (estratégico e, se fizer sentido, operacional).</li>
+  <li style="margin-bottom:6px;">Criar todas as atividades da cadência de uma vez, já com data, no negócio da conta. Cada toque é uma atividade no Pipedrive.</li>
+  <li style="margin-bottom:6px;">Escolher o gancho: um empreendimento em lançamento ou obra, um perfil parecido no banco de provas ou o histórico com a Otus.</li>
+</ol>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Durante a cadência:</strong></p>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;">Um toque é uma tentativa num canal. Ligação não atendida conta como toque; deixar recado ou mandar WhatsApp logo depois é outro toque.</li>
+  <li style="margin-bottom:6px;">Cada toque tem um motivo novo para a pessoa responder. Nada de "só passando para saber se viu meu e-mail".</li>
+  <li style="margin-bottom:6px;">Ligações em horários diferentes ao longo da cadência (início da manhã, depois do almoço, fim do dia). Atendeu: abra com o pitch da persona.</li>
+  <li style="margin-bottom:6px;">Mensagens diretas, consultivas e sem cara de automação. WhatsApp e LinkedIn curtos.</li>
+  <li style="margin-bottom:6px;">A pré-venda só valida se a empresa trabalha em BIM e se a coordenação ou compatibilização é interna ou externa.</li>
+  <li style="margin-bottom:6px;">Contatos novos ou corrigidos entram no Pipedrive no mesmo dia, com a origem do dado em nota.</li>
+</ul>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">Saída da cadência</th><th style="padding:9px 12px; text-align:left;">O que fazer</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Aceitou conversar</td><td style="padding:8px 12px; vertical-align:top;">Agendar a reunião de descoberta (45 min), cancelar os toques restantes e mover o negócio</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">"Não sou eu, fale com fulano"</td><td style="padding:8px 12px; vertical-align:top;">Pedir nome e melhor canal. O indicado entra na cadência a partir do D1, com a indicação como gancho</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Objeção (preço, timing, "já temos quem faça", "fazemos interno")</td><td style="padding:8px 12px; vertical-align:top;">Identificar o tipo e contornar uma vez com o material certo. Manteve a objeção: encerrar com o motivo correto</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Pediu para não ser contatado</td><td style="padding:8px 12px; vertical-align:top;">Encerrar na hora, registrar e marcar a pessoa com a etiqueta Blacklist. Não reprospectar</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Sem resposta após o último toque</td><td style="padding:8px 12px; vertical-align:top;">Encerrar com motivo de perda (Tentativas de contato esgotadas): quarentena de 90 dias com nutrição pelo marketing</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Resposta depois do D20</td><td style="padding:8px 12px; vertical-align:top;">Retomar normalmente: a conversa vale mais que o calendário</td></tr>
+  </tbody>
+</table>
+<h4 class="mini">Cenário 1: madura digitalmente, sem cadastro no CRM</h4>
+<p style="font-size:13px; margin-bottom:10px;">A conta é nova para a Otus, então a cadência precisa primeiro gerar reconhecimento e só depois pedir a reunião. D0: buscar as personas no LinkedIn e e-mail e telefone no Apollo (conferindo cargo e empresa no LinkedIn), cadastrar organização e pessoas no Pipedrive com a origem do dado e achar um empreendimento em lançamento ou obra no site ou Instagram.</p>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">#</th><th style="padding:9px 12px; text-align:left;">Dia</th><th style="padding:9px 12px; text-align:left;">Canal</th><th style="padding:9px 12px; text-align:left;">Para quem</th><th style="padding:9px 12px; text-align:left;">O que fazer</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">1</td><td style="padding:8px 12px; vertical-align:top;">D1 (seg)</td><td style="padding:8px 12px; vertical-align:top;">LinkedIn</td><td style="padding:8px 12px; vertical-align:top;">Tático + estratégico</td><td style="padding:8px 12px; vertical-align:top;">Visitar o perfil e enviar convite (sem nota ou com uma linha)</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">2</td><td style="padding:8px 12px; vertical-align:top;">D1 (seg)</td><td style="padding:8px 12px; vertical-align:top;">E-mail 1</td><td style="padding:8px 12px; vertical-align:top;">Tático</td><td style="padding:8px 12px; vertical-align:top;">Abertura com o pitch da persona, ligado a um empreendimento deles. Fechar com uma pergunta simples</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">3</td><td style="padding:8px 12px; vertical-align:top;">D3 (qua)</td><td style="padding:8px 12px; vertical-align:top;">Ligação 1</td><td style="padding:8px 12px; vertical-align:top;">Tático</td><td style="padding:8px 12px; vertical-align:top;">Abrir com o pitch. Não atendeu: seguir para o toque 4</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">4</td><td style="padding:8px 12px; vertical-align:top;">D3 (qua)</td><td style="padding:8px 12px; vertical-align:top;">WhatsApp 1</td><td style="padding:8px 12px; vertical-align:top;">Tático</td><td style="padding:8px 12px; vertical-align:top;">Duas ou três linhas: quem é, por que ele, referência ao e-mail. Sem link e sem anexo</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">5</td><td style="padding:8px 12px; vertical-align:top;">D5 (sex)</td><td style="padding:8px 12px; vertical-align:top;">LinkedIn</td><td style="padding:8px 12px; vertical-align:top;">Tático</td><td style="padding:8px 12px; vertical-align:top;">Aceitou: mensagem curta com algo útil sobre a região ou o tipo de obra. Não aceitou: curtir ou comentar um post recente</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">6</td><td style="padding:8px 12px; vertical-align:top;">D8 (seg)</td><td style="padding:8px 12px; vertical-align:top;">E-mail 2</td><td style="padding:8px 12px; vertical-align:top;">Tático</td><td style="padding:8px 12px; vertical-align:top;">Na mesma thread do e-mail 1: prova de valor de um perfil parecido</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">7</td><td style="padding:8px 12px; vertical-align:top;">D10 (qua)</td><td style="padding:8px 12px; vertical-align:top;">Ligação 2</td><td style="padding:8px 12px; vertical-align:top;">Tático</td><td style="padding:8px 12px; vertical-align:top;">Horário diferente da ligação 1</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">8</td><td style="padding:8px 12px; vertical-align:top;">D12 (sex)</td><td style="padding:8px 12px; vertical-align:top;">WhatsApp 2</td><td style="padding:8px 12px; vertical-align:top;">Tático</td><td style="padding:8px 12px; vertical-align:top;">Material visual curto (trecho de relatório ou one-page) + "a compatibilização de vocês é feita internamente ou com parceiro?"</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">9</td><td style="padding:8px 12px; vertical-align:top;">D16 (ter)</td><td style="padding:8px 12px; vertical-align:top;">Ligação 3</td><td style="padding:8px 12px; vertical-align:top;">Tático</td><td style="padding:8px 12px; vertical-align:top;">Terceiro horário. Caixa postal: recado de 15 segundos</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">10</td><td style="padding:8px 12px; vertical-align:top;">D19 (sex)</td><td style="padding:8px 12px; vertical-align:top;">E-mail 3</td><td style="padding:8px 12px; vertical-align:top;">Tático</td><td style="padding:8px 12px; vertical-align:top;">Encerramento: avisa que vai parar de insistir, deixa a porta aberta e pergunta se existe outra pessoa certa para o assunto</td></tr>
+  </tbody>
+</table>
+<div class="obs"><strong>Apoio, persona estratégica:</strong> convite no LinkedIn (D1), e-mail com a prova de valor no ângulo estratégico (D8, e-mail separado) e mensagem no LinkedIn ou e-mail curto (D15).</div>
+<h4 class="mini">Cenário 2: madura digitalmente, com cadastro no CRM</h4>
+<p style="font-size:13px; margin-bottom:10px;">Abre pelo WhatsApp, porque já existe relação: a cadência retoma uma conversa. D0: ler no Pipedrive o último negócio (etapa, motivo de perda, notas, quem conversou e quando), conferir no LinkedIn se os contatos continuam na empresa e no mesmo cargo, completar contatos pelo Apollo e escolher o gancho pelo motivo do encerramento anterior.</p>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">Motivo anterior</th><th style="padding:9px 12px; text-align:left;">Gancho da retomada</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Timing ou sem projeto no momento</td><td style="padding:8px 12px; vertical-align:top;">Novo empreendimento deles (lançamento, obra, aprovação)</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Fazemos internamente</td><td style="padding:8px 12px; vertical-align:top;">Prova de valor de perfil parecido que também fazia interno</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Perdemos para concorrente</td><td style="padding:8px 12px; vertical-align:top;">Como está sendo a coordenação no projeto atual. Nunca falar mal do concorrente</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Projeto já avançado</td><td style="padding:8px 12px; vertical-align:top;">Ciclo isolado de compatibilização como porta de entrada</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Sem retorno</td><td style="padding:8px 12px; vertical-align:top;">Tratar quase como conta nova, citando só que a Otus já conversou com a empresa</td></tr>
+  </tbody>
+</table>
+<p style="font-size:13px; margin-bottom:10px;">Se o contato antigo saiu, aborde o substituto com "a Otus já conversou com a [empresa] em [ano] sobre a coordenação dos projetos", e escreva também para o contato antigo na empresa nova: ele pode virar uma conta.</p>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">#</th><th style="padding:9px 12px; text-align:left;">Dia</th><th style="padding:9px 12px; text-align:left;">Canal</th><th style="padding:9px 12px; text-align:left;">Para quem</th><th style="padding:9px 12px; text-align:left;">O que fazer</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">1</td><td style="padding:8px 12px; vertical-align:top;">D1 (seg)</td><td style="padding:8px 12px; vertical-align:top;">WhatsApp 1</td><td style="padding:8px 12px; vertical-align:top;">Quem já conversou com a Otus</td><td style="padding:8px 12px; vertical-align:top;">Retomada pessoal, citando a conversa anterior e o gancho. Pessoa nova: trocar por e-mail 1</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">2</td><td style="padding:8px 12px; vertical-align:top;">D1 (seg)</td><td style="padding:8px 12px; vertical-align:top;">LinkedIn</td><td style="padding:8px 12px; vertical-align:top;">Tático + estratégico</td><td style="padding:8px 12px; vertical-align:top;">Convite, se ainda não conectados; se já conectados, visitar o perfil</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">3</td><td style="padding:8px 12px; vertical-align:top;">D2 (ter)</td><td style="padding:8px 12px; vertical-align:top;">Ligação 1</td><td style="padding:8px 12px; vertical-align:top;">Tático</td><td style="padding:8px 12px; vertical-align:top;">Abrir pela retomada: "da última vez vocês estavam com X, como ficou?"</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">4</td><td style="padding:8px 12px; vertical-align:top;">D4 (qui)</td><td style="padding:8px 12px; vertical-align:top;">E-mail 1</td><td style="padding:8px 12px; vertical-align:top;">Tático</td><td style="padding:8px 12px; vertical-align:top;">O que mudou desde a última conversa (o gancho do D0)</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">5</td><td style="padding:8px 12px; vertical-align:top;">D8 (seg)</td><td style="padding:8px 12px; vertical-align:top;">Ligação 2</td><td style="padding:8px 12px; vertical-align:top;">Tático</td><td style="padding:8px 12px; vertical-align:top;">Horário diferente da ligação 1</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">6</td><td style="padding:8px 12px; vertical-align:top;">D9 (ter)</td><td style="padding:8px 12px; vertical-align:top;">LinkedIn</td><td style="padding:8px 12px; vertical-align:top;">Tático</td><td style="padding:8px 12px; vertical-align:top;">Mensagem curta ou interação em post</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">7</td><td style="padding:8px 12px; vertical-align:top;">D11 (qui)</td><td style="padding:8px 12px; vertical-align:top;">E-mail 2</td><td style="padding:8px 12px; vertical-align:top;">Tático</td><td style="padding:8px 12px; vertical-align:top;">Prova de valor de perfil parecido, na mesma thread do e-mail 1</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">8</td><td style="padding:8px 12px; vertical-align:top;">D15 (seg)</td><td style="padding:8px 12px; vertical-align:top;">WhatsApp 2</td><td style="padding:8px 12px; vertical-align:top;">Tático</td><td style="padding:8px 12px; vertical-align:top;">Pergunta direta: quais projetos estão em andamento e se a compatibilização é interna ou externa hoje</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">9</td><td style="padding:8px 12px; vertical-align:top;">D17 (qua)</td><td style="padding:8px 12px; vertical-align:top;">Ligação 3</td><td style="padding:8px 12px; vertical-align:top;">Tático</td><td style="padding:8px 12px; vertical-align:top;">Terceiro horário, recado curto se cair na caixa postal</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">10</td><td style="padding:8px 12px; vertical-align:top;">D19 (sex)</td><td style="padding:8px 12px; vertical-align:top;">WhatsApp ou e-mail</td><td style="padding:8px 12px; vertical-align:top;">Tático</td><td style="padding:8px 12px; vertical-align:top;">Encerramento no canal em que houve mais sinal (mensagem lida, e-mail aberto)</td></tr>
+  </tbody>
+</table>
+<div class="obs"><strong>Apoio, persona estratégica:</strong> se o negócio anterior travou na decisão ("vou ver com a diretoria"), o estratégico recebe e-mail próprio no D4 e uma ligação no D12. Nos demais casos, os mesmos toques de apoio do Cenário 1.</div>
+<h4 class="mini">Cenário 3: imatura digitalmente, com cadastro no CRM</h4>
+<p style="font-size:13px; margin-bottom:10px;">Toques concentrados em telefone e WhatsApp, os canais que essas empresas usam de verdade. O maior risco é o dado do CRM estar velho, então a primeira semana também serve para validá-lo. D0: ler o histórico do último negócio, testar os dados (o celular tem WhatsApp? o e-mail é pessoal ou genérico?) e ver Instagram, site com telefone ou stand de vendas como rota alternativa. Em empresa imatura, sócio, diretor e engenheiro costumam ser poucas pessoas acumulando funções: puxe a conversa para o custo de resolver problema na obra em vez de no projeto.</p>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">#</th><th style="padding:9px 12px; text-align:left;">Dia</th><th style="padding:9px 12px; text-align:left;">Canal</th><th style="padding:9px 12px; text-align:left;">Para quem</th><th style="padding:9px 12px; text-align:left;">O que fazer</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">1</td><td style="padding:8px 12px; vertical-align:top;">D1 (seg)</td><td style="padding:8px 12px; vertical-align:top;">Ligação 1</td><td style="padding:8px 12px; vertical-align:top;">Contato do CRM</td><td style="padding:8px 12px; vertical-align:top;">Abrir pela retomada. Caiu na recepção: usar o roteiro de recepção</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">2</td><td style="padding:8px 12px; vertical-align:top;">D1 (seg)</td><td style="padding:8px 12px; vertical-align:top;">WhatsApp 1</td><td style="padding:8px 12px; vertical-align:top;">Contato do CRM</td><td style="padding:8px 12px; vertical-align:top;">"Tentei te ligar agora" + quem é + motivo em duas linhas</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">3</td><td style="padding:8px 12px; vertical-align:top;">D3 (qua)</td><td style="padding:8px 12px; vertical-align:top;">E-mail 1 ou Instagram</td><td style="padding:8px 12px; vertical-align:top;">Contato ou empresa</td><td style="padding:8px 12px; vertical-align:top;">E-mail pessoal: retomada. E-mail genérico ou só Instagram: pedir encaminhamento para quem cuida dos projetos</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">4</td><td style="padding:8px 12px; vertical-align:top;">D5 (sex)</td><td style="padding:8px 12px; vertical-align:top;">Ligação 2</td><td style="padding:8px 12px; vertical-align:top;">Contato do CRM</td><td style="padding:8px 12px; vertical-align:top;">Horário diferente da ligação 1</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">5</td><td style="padding:8px 12px; vertical-align:top;">D9 (ter)</td><td style="padding:8px 12px; vertical-align:top;">WhatsApp 2</td><td style="padding:8px 12px; vertical-align:top;">Contato do CRM</td><td style="padding:8px 12px; vertical-align:top;">Prova visual: imagem de um conflito encontrado antes da obra. Neste público, imagem funciona melhor que texto</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">6</td><td style="padding:8px 12px; vertical-align:top;">D11 (qui)</td><td style="padding:8px 12px; vertical-align:top;">Ligação 3</td><td style="padding:8px 12px; vertical-align:top;">Recepção ou stand</td><td style="padding:8px 12px; vertical-align:top;">Rota alternativa: confirmar se o contato ainda é o responsável e pegar o canal direto de quem for</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">7</td><td style="padding:8px 12px; vertical-align:top;">D16 (ter)</td><td style="padding:8px 12px; vertical-align:top;">Ligação 4</td><td style="padding:8px 12px; vertical-align:top;">Contato confirmado</td><td style="padding:8px 12px; vertical-align:top;">Horário ainda não testado</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">8</td><td style="padding:8px 12px; vertical-align:top;">D19 (sex)</td><td style="padding:8px 12px; vertical-align:top;">WhatsApp 3</td><td style="padding:8px 12px; vertical-align:top;">Contato confirmado</td><td style="padding:8px 12px; vertical-align:top;">Encerramento: porta aberta e pergunta se existe outra pessoa que cuida dos projetos</td></tr>
+  </tbody>
+</table>
+<div class="atencao"><strong>Troca de rota:</strong> duas ligações sem atender e WhatsApp sem sinal de leitura até o D5 indicam que o dado está morto. A partir do D8, use as rotas do Guia de Descoberta de Contatos e siga os toques restantes com o contato novo.</div>
+<h4 class="mini">Cenário 4: imatura digitalmente, sem cadastro no CRM</h4>
+<p style="font-size:13px; margin-bottom:10px;">Os 3 primeiros dias servem para descobrir quem decide, e só depois a cadência vai para a pessoa. D0: pesquisa online pelas rotas 1 a 4 do Guia de Descoberta, com limite sugerido de 20 minutos por conta, e cadastro da organização no Pipedrive com o que achar. Meta do D1 ao D3: nome e um canal direto (celular, WhatsApp ou e-mail) do responsável por projetos ou engenharia, ou de um sócio.</p>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">#</th><th style="padding:9px 12px; text-align:left;">Dia</th><th style="padding:9px 12px; text-align:left;">Canal</th><th style="padding:9px 12px; text-align:left;">Para quem</th><th style="padding:9px 12px; text-align:left;">O que fazer</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">1</td><td style="padding:8px 12px; vertical-align:top;">D1 (seg)</td><td style="padding:8px 12px; vertical-align:top;">Ligação</td><td style="padding:8px 12px; vertical-align:top;">Recepção ou escritório</td><td style="padding:8px 12px; vertical-align:top;">Roteiro de recepção: pegar nome, canal e melhor horário do responsável. Sem pitch aqui</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">2</td><td style="padding:8px 12px; vertical-align:top;">D1 (seg)</td><td style="padding:8px 12px; vertical-align:top;">WhatsApp ou Instagram da empresa</td><td style="padding:8px 12px; vertical-align:top;">Canal geral</td><td style="padding:8px 12px; vertical-align:top;">Pedir o contato de quem cuida dos projetos, citando um empreendimento deles</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">3</td><td style="padding:8px 12px; vertical-align:top;">D3 (qua)</td><td style="padding:8px 12px; vertical-align:top;">Ligação ou WhatsApp</td><td style="padding:8px 12px; vertical-align:top;">Contato descoberto</td><td style="padding:8px 12px; vertical-align:top;">Abertura com o pitch, usando a indicação: "a [nome] da recepção me passou seu contato"</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">4</td><td style="padding:8px 12px; vertical-align:top;">D5 (sex)</td><td style="padding:8px 12px; vertical-align:top;">E-mail 1 ou WhatsApp</td><td style="padding:8px 12px; vertical-align:top;">Contato descoberto</td><td style="padding:8px 12px; vertical-align:top;">E-mail se houver; senão, WhatsApp com o motivo em duas linhas</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">5</td><td style="padding:8px 12px; vertical-align:top;">D9 (ter)</td><td style="padding:8px 12px; vertical-align:top;">Ligação 2</td><td style="padding:8px 12px; vertical-align:top;">Contato descoberto</td><td style="padding:8px 12px; vertical-align:top;">Horário diferente</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">6</td><td style="padding:8px 12px; vertical-align:top;">D11 (qui)</td><td style="padding:8px 12px; vertical-align:top;">WhatsApp</td><td style="padding:8px 12px; vertical-align:top;">Contato descoberto</td><td style="padding:8px 12px; vertical-align:top;">Prova visual (conflito encontrado antes da obra) + "vocês fazem compatibilização dos projetos hoje?"</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">7</td><td style="padding:8px 12px; vertical-align:top;">D16 (ter)</td><td style="padding:8px 12px; vertical-align:top;">Ligação 3</td><td style="padding:8px 12px; vertical-align:top;">Contato descoberto</td><td style="padding:8px 12px; vertical-align:top;">Horário ainda não testado</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">8</td><td style="padding:8px 12px; vertical-align:top;">D19 (sex)</td><td style="padding:8px 12px; vertical-align:top;">WhatsApp</td><td style="padding:8px 12px; vertical-align:top;">Contato descoberto</td><td style="padding:8px 12px; vertical-align:top;">Encerramento com porta aberta</td></tr>
+  </tbody>
+</table>
+<div class="obs">Se no D3 ainda não houver nome, os toques 3 a 8 seguem pelo canal geral, sempre pedindo o encaminhamento, e as rotas 5 a 8 do Guia de Descoberta são tentadas em paralelo. No Pipedrive, registre o canal geral como a pessoa "Recepção, [empresa]" até achar o responsável.</div>
 
 <h3 class="sub" id="cadencia-inbound" style="margin-top:24px;">Inbound - Indicação / Levantada de Mão / Educação</h3>
 <table>
@@ -473,31 +750,59 @@ Se puder me ligar ou me mandar esses dados aqui, consigo te dar um retorno rapid
 <div class="obs"><strong>Pós-evento e reativação:</strong> sequência de três mensagens e ganchos sem check-in genérico em <a href="#conv-reativacao">Conversas que Convertem</a>.</div>
 
 
-<h3 class="sub" id="cadencia-alternativo" style="margin-top:24px;">Outbound Alternativo - Sem LinkedIn / Apollo</h3>
-<table>
-  <tr><th>Dia</th><th>Contato</th><th>Canal</th><th>Objetivo / Mensagem</th></tr>
-  <tr><td>0</td><td>-</td><td>LinkedIn</td><td>Conectar ao fazer a lista de qualificação</td></tr>
-  <tr><td>1</td><td>1ª Tentativa</td><td>Ligação</td><td>Ligar para a secretaria e captar contatos dos responsáveis por projetos</td></tr>
-  <tr><td>1</td><td>2ª Tentativa</td><td>WhatsApp comercial</td><td>Chamar pedindo o contato dos responsáveis por projetos</td></tr>
-  <tr><td>3</td><td>3ª Tentativa</td><td>Ligação</td><td>Ligar para a secretaria e captar contatos dos responsáveis por projetos</td></tr>
-  <tr><td>4</td><td>4ª Tentativa</td><td>WhatsApp comercial</td><td>Chamar pedindo o contato dos responsáveis por projetos</td></tr>
-  <tr><td>6</td><td>5ª Tentativa</td><td>Ligação</td><td>Ligar para a secretaria e captar contatos dos responsáveis por projetos</td></tr>
-  <tr><td>7</td><td>6ª Tentativa</td><td>Acionar parceiros</td><td>Acionar parceiro local pedindo contato dos principais leads</td></tr>
+<h3 class="sub" id="cadencia-alternativo">Guia de Descoberta de Contatos</h3>
+<p style="font-size:13px; margin-bottom:10px;">Quando a pessoa não está no LinkedIn nem no Apollo, ela quase sempre aparece em algum lugar ligado às obras da empresa. Siga as rotas na ordem: de 1 a 4 é pesquisa rápida (D0); de 5 a 8 exige contato com alguém.</p>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">Rota</th><th style="padding:9px 12px; text-align:left;">Onde procurar</th><th style="padding:9px 12px; text-align:left;">O que tirar dali</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">1. Site da empresa</td><td style="padding:8px 12px; vertical-align:top;">Contato, "quem somos", equipe, rodapé, ficha técnica dos empreendimentos</td><td style="padding:8px 12px; vertical-align:top;">Telefones, e-mails, nomes de sócios e, às vezes, dos projetistas</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">2. CNPJ público</td><td style="padding:8px 12px; vertical-align:top;">Consulta de CNPJ (Receita ou sites de consulta)</td><td style="padding:8px 12px; vertical-align:top;">Quadro de sócios (em empresa pequena, é a persona estratégica), telefone e e-mail cadastrais</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">3. Google</td><td style="padding:8px 12px; vertical-align:top;">Perfil da empresa no Google e no Maps</td><td style="padding:8px 12px; vertical-align:top;">Telefone, WhatsApp, endereço do escritório, fotos de obras</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">4. Instagram e Facebook</td><td style="padding:8px 12px; vertical-align:top;">Perfil da empresa e de cada empreendimento</td><td style="padding:8px 12px; vertical-align:top;">Link de WhatsApp na bio, pessoas marcadas (sócios, engenheiros, arquitetos), obras em andamento</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">5. Stand de vendas ou corretor</td><td style="padding:8px 12px; vertical-align:top;">WhatsApp do comercial do empreendimento</td><td style="padding:8px 12px; vertical-align:top;">O comercial responde rápido. Pergunte quem cuida dos projetos ou da engenharia daquele empreendimento</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">6. Placa de obra</td><td style="padding:8px 12px; vertical-align:top;">Na obra, em foto de obra ou no Google Street View</td><td style="padding:8px 12px; vertical-align:top;">Engenheiro responsável técnico (com registro no CREA) e escritórios de projeto. Cidades com consulta de alvarás também mostram o responsável</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">7. Projetistas da empresa</td><td style="padding:8px 12px; vertical-align:top;">Escritórios achados nas rotas 1, 4 e 6 (costumam estar no LinkedIn e no Apollo)</td><td style="padding:8px 12px; vertical-align:top;">Ponte para quem coordena os projetos na construtora. Também são potenciais parceiros da Otus</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">8. Rede da Otus</td><td style="padding:8px 12px; vertical-align:top;">Pipedrive (pessoas e notas que citam a empresa), vendedor, CS, ex-funcionários no LinkedIn, entidades e eventos da região</td><td style="padding:8px 12px; vertical-align:top;">Nome do responsável e, se possível, uma indicação</td></tr>
+  </tbody>
 </table>
-<div class="cadencia-perdido">PERDIDO após 6ª tentativa sem resposta</div>
+<h4 class="mini">Roteiro de recepção (ligação ou WhatsApp da empresa)</h4>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Abertura: "Oi, aqui é [nome], da Otus Engenharia. Quem cuida da parte de projetos dos empreendimentos de vocês hoje? É alguém daí ou um escritório de fora?"
 
-<h3 class="sub" id="cadencia-ecossistema" style="margin-top:24px;">Ecossistema</h3>
-<table>
-  <tr><th>Dia</th><th>Contato</th><th>Canal</th><th>Objetivo / Mensagem</th></tr>
-  <tr><td>0</td><td>Geração de Lista</td><td>LinkedIn</td><td>Enviar conexão no LinkedIn</td></tr>
-  <tr><td>1</td><td>1ª Tentativa</td><td>WhatsApp</td><td>Whats 1 - buscar contato com resgate da última conversa</td></tr>
-  <tr><td>3</td><td>2ª Tentativa</td><td>WhatsApp</td><td>Whats 2 - buscar resposta puxando qualificação</td></tr>
-  <tr><td>4</td><td>3ª Tentativa</td><td>E-mail</td><td>E-mail 1 - contextualizar tentativa anterior e questionar pergunta de qualificação</td></tr>
-  <tr><td>6</td><td>4ª Tentativa</td><td>LinkedIn</td><td>LinkedIn 1 - contextualizar puxando qualificação</td></tr>
-  <tr><td>8</td><td>5ª Tentativa</td><td>E-mail</td><td>E-mail 2 - nutrição com conteúdo (case ou convite) com pergunta de qualificação</td></tr>
-  <tr><td>10</td><td>6ª Tentativa</td><td>WhatsApp</td><td>Whats 3 - break off com portfólio</td></tr>
+Se perguntarem do que se trata: "É sobre a coordenação dos projetos do [empreendimento]. Prefiro falar direto com quem cuida disso. Qual é o melhor WhatsApp ou e-mail?"</div>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;">A segunda pergunta da abertura já indica se a coordenação é interna ou externa.</li>
+  <li style="margin-bottom:6px;">Não faça o pitch para a recepção nem peça "o responsável por compras". Saia com nome, canal e melhor horário.</li>
+  <li style="margin-bottom:6px;">Anote o nome de quem atendeu e use no toque seguinte: "a [nome] me passou seu contato".</li>
+</ul>
+<div class="atencao"><strong>Cuidados:</strong> montar e-mail por padrão (nome@dominio) só como último recurso, porque e-mail devolvido prejudica a entrega dos próximos. Todo contato descoberto entra no Pipedrive com cargo e uma nota com a fonte (ex.: "origem: placa de obra do Residencial X"). Use só dados profissionais ou da empresa, e respeite quem pedir para não ser contatado.</div>
+<h3 class="sub" id="cadencia-ecossistema">Listas Semanais de Prospecção</h3>
+<p style="font-size:13px; margin-bottom:10px;">Toda semana cada pré-venda recebe uma lista de 15 contas da base do Pipedrive, da região de mercado em curso, já criadas como negócios na etapa Entrada do funil Novos Clientes. A prioridade é a conta com decisor acessível por WhatsApp e melhor fit de ICP (veja os tiers em <a href="#icp-filtro">ICP</a>). As contas são distribuídas alternadas entre as pré-vendas dentro de cada tier, para os resultados serem comparáveis.</p>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Ficam fora da lista</strong> as contas que:</p>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;">não têm estado no endereço (vão para correção de cadastro);</li>
+  <li style="margin-bottom:6px;">são clientes ativos ou têm a etiqueta Blacklist;</li>
+  <li style="margin-bottom:6px;">têm qualquer campo fora do ICP, ou o último negócio perdido por Fora do ICP;</li>
+  <li style="margin-bottom:6px;">têm negócio aberto em Novos Clientes ou em funil de cliente (Renovações, Aditivos, Upsell);</li>
+  <li style="margin-bottom:6px;">tiveram negócio fechado há menos de 120 dias (Lead duplicado não conta);</li>
+  <li style="margin-bottom:6px;">não têm nenhum contato com telefone.</li>
+</ul>
+<p style="font-size:13px; margin-bottom:10px;">Contatos com etiqueta Blacklist ou Contato duplicado, ou com Status como colaborador = Inativo, não são usados.</p>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">Campo do negócio</th><th style="padding:9px 12px; text-align:left;">Valor</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Funil e etapa</td><td style="padding:8px 12px; vertical-align:top;">Novos Clientes, etapa Entrada</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Proprietário e Pré-vendas</td><td style="padding:8px 12px; vertical-align:top;">A pré-venda da lista</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Pessoa de contato</td><td style="padding:8px 12px; vertical-align:top;">O decisor sugerido</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Canal de origem</td><td style="padding:8px 12px; vertical-align:top;">Prospecção Ecossistema, se a conta teve negócio que passou pela Reunião de Descoberta nos últimos 12 meses; senão, Outbound - Inteligência comercial</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Sub origem</td><td style="padding:8px 12px; vertical-align:top;">Lista + região + semana, para auditoria do lote</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Nota</td><td style="padding:8px 12px; vertical-align:top;">Último negócio, motivo da perda, última atividade e o gancho para a abordagem</td></tr>
+  </tbody>
 </table>
-<div class="cadencia-perdido">PERDIDO após 6ª tentativa sem resposta</div>
+<div class="obs"><strong>O que é com você:</strong> validar o contato antes do primeiro toque (celular não garante WhatsApp; a pessoa pode ter mudado de empresa), apontar contatos inválidos e preencher o motivo em todo negócio perdido. A taxa de reunião é medida por tier e por pré-venda.</div>
 
 <h3 style="color:#1C1C1B; margin-top:32px;">Pesquisa Antes de Abordar</h3>
 <p style="margin-bottom:12px;">Uma boa pesquisa gera uma boa abordagem. Princípio: <strong>"mostre que me conhece"</strong> - o lead percebe quando o SDR fez o dever de casa.</p>
@@ -791,45 +1096,239 @@ Acha justo?"</div>
   "Oi [NOME], sou [SEU NOME] da Otus Engenharia. Poderia me passar o contato da pessoa responsável pela gestão de projetos/obras?"
 </div>
 
-<h2 class="section-title" id="pitch">Pitch da Otus - Escalada de Cargos</h2>
-
-<div class="obs">Sempre tentar marcar reunião com o nível mais alto possível. <strong>Escalada: Estagiário → Analista → Coordenador → Gerente → Diretor</strong></div>
-
-<table>
-  <tr><th>Cargo</th><th>Objetivo da abordagem</th><th>Próximo passo</th><th>Foco do SPIN</th></tr>
-  <tr><td><strong>Estagiário</strong></td><td>Avançar para Analista</td><td>Pegar contato de Analista/Coordenador</td><td>Situação de obras (CATCH)</td></tr>
-  <tr><td><strong>Analista</strong></td><td>Avançar para Gerente (ou Coordenador)</td><td>Pegar contato / Marcar call de diagnóstico</td><td>Problemas específicos de projeto + mapeamento de softwares BIM</td></tr>
-  <tr><td><strong>Coordenador</strong></td><td>Marcar reunião levando Gerente e/ou Diretor</td><td>Marcar reunião</td><td>Problemas de pessoas e processos do projeto</td></tr>
-  <tr><td><strong>Gerente</strong></td><td>Marcar reunião levando o Diretor</td><td>Marcar reunião</td><td>Problemas de tomada de decisão com informações falhas</td></tr>
-  <tr><td><strong>Diretor</strong></td><td>Marcar a reunião comercial</td><td>-</td><td>Problemas mais importantes do empreendimento</td></tr>
+<h2 class="section-title" id="pitch">Pitches de Prospecção por Persona</h2>
+<p style="font-size:13px; margin-bottom:10px;">Mensagens base para e-mail, WhatsApp e abertura de ligação, organizadas por persona. São o ponto de partida de toda prospecção: ajuste à conta que está abordando e registre o que gera mais conexão. Na cadência, o primeiro contato é com a persona tática; a estratégica recebe toques de apoio.</p>
+<h3 class="sub" id="pitch-estrutura">Como Montar uma Mensagem (AIDA)</h3>
+<div class="steps">
+  <div class="step"><div class="step-num">1</div><div class="step-body"><strong>Atenção:</strong> uma pergunta sobre uma situação que a pessoa reconhece na rotina dela, nunca uma dor abstrata como "falta de eficiência".</div></div>
+  <div class="step"><div class="step-num">2</div><div class="step-body"><strong>Interesse:</strong> o contexto daquela conta: o empreendimento que você viu ou, sem empreendimento, a cidade e um cliente local.</div></div>
+  <div class="step"><div class="step-num">3</div><div class="step-body"><strong>Desejo:</strong> uma prova de cliente parecido, de preferência da mesma região. No primeiro toque basta citar o cliente; o resultado entra no follow-up.</div></div>
+  <div class="step"><div class="step-num">4</div><div class="step-body"><strong>Ação:</strong> um único próximo passo: uma pergunta de qualificação ou o convite para a reunião de 45 minutos.</div></div>
+</div>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;">Na ligação, a abertura faz uma pergunta e a conversa segue pela resposta, com um SPIN leve. O roteiro organiza o raciocínio; quem conduz é a escuta.</li>
+  <li style="margin-bottom:6px;">Tom de conversa: quem você é, o cliente local e uma pergunta sobre como a empresa resolve hoje. Sem dado, frase de efeito ou apresentação de serviço no primeiro toque.</li>
+  <li style="margin-bottom:6px;">Nunca diga que a Otus é melhor que a solução atual. Primeiro entenda como a empresa resolve hoje e se ainda escapa alguma coisa para a obra. O contraste vem depois, pelo método, sem citar concorrente pelo nome.</li>
+  <li style="margin-bottom:6px;">Preencha todos os campos entre colchetes. Sem empreendimento conhecido, use os pitches de prospecção fria.</li>
+  <li style="margin-bottom:6px;">[Cliente local] é um cliente da mesma região, com nome liberado. Na dúvida, confirme com o coordenador antes de citar.</li>
+  <li style="margin-bottom:6px;">A pré-venda qualifica só BIM e coordenação (interna ou com empresa especializada). Timing e diagnóstico ficam com o vendedor.</li>
+</ul>
+<h3 class="sub" id="pitch-personas">Personas: com Quem Você Está Falando</h3>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;"></th><th style="padding:9px 12px; text-align:left;">Estratégica</th><th style="padding:9px 12px; text-align:left;">Tática</th><th style="padding:9px 12px; text-align:left;">Operacional</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Cargos</td><td style="padding:8px 12px; vertical-align:top;">Diretor de engenharia ou projetos, sócio</td><td style="padding:8px 12px; vertical-align:top;">Gerente ou coordenador de projetos, produto, incorporação ou engenharia</td><td style="padding:8px 12px; vertical-align:top;">Analista, engenheiro ou arquiteto de projetos; em empresa menor, o responsável por projetos</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Dor observável</td><td style="padding:8px 12px; vertical-align:top;">Problema de projeto que aparece na obra e vira aditivo e estouro de orçamento; desvio de margem para explicar aos sócios</td><td style="padding:8px 12px; vertical-align:top;">Projetista que não entrega no prazo, reunião que não fecha decisão, lançamento novo sem gente para tocar</td><td style="padding:8px 12px; vertical-align:top;">Revisão de projetista fora do fluxo, versão errada circulando, obra ligando com dúvida que o projeto não responde</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Hipótese</td><td style="padding:8px 12px; vertical-align:top;">Decisões que definem custo e margem estão sendo empurradas para o canteiro</td><td style="padding:8px 12px; vertical-align:top;">O tempo do gestor vai para cobrar projetista e organizar informação, e falta tempo para as decisões de produto</td><td style="padding:8px 12px; vertical-align:top;">A compatibilização atual não dá segurança para liberar projeto para obra</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Onde dói mais</td><td style="padding:8px 12px; vertical-align:top;">Incorporadora e construtora, com lançamento em estudo preliminar ou anteprojeto</td><td style="padding:8px 12px; vertical-align:top;">Equipe de projetos de até 3 pessoas tocando vários empreendimentos</td><td style="padding:8px 12px; vertical-align:top;">Primeiro projeto em BIM ou obra prestes a iniciar</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Por que agora</td><td style="padding:8px 12px; vertical-align:top;">Lançamento anunciado, terreno novo, obra recém-entregue, expansão de praça</td><td style="padding:8px 12px; vertical-align:top;">Novo empreendimento na esteira, vaga aberta em projetos, empreendimento em anteprojeto ou pré-executivo</td><td style="padding:8px 12px; vertical-align:top;">Primeiro projeto em BIM, obra prestes a iniciar, executivos atrasados</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Como resolve hoje</td><td style="padding:8px 12px; vertical-align:top;">Não muda nada: o problema é absorvido como custo de obra</td><td style="padding:8px 12px; vertical-align:top;">Equipe interna sobrecarregada, ou projeto contratado em BIM achando que virá compatibilizado</td><td style="padding:8px 12px; vertical-align:top;">Compatibilização interna ou por software que só lista colisões</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Prova principal</td><td style="padding:8px 12px; vertical-align:top;">[Cliente local]: [resultado]; resolver na obra custa de 10 a 50 vezes mais</td><td style="padding:8px 12px; vertical-align:top;">35 disciplinas e 450 apontamentos em duas torres de uso misto em Itapema, com redesenho do produto em quatro meses</td><td style="padding:8px 12px; vertical-align:top;">1.710 apontamentos em empreendimento de sete torres, 70% deles fora da interferência entre disciplinas</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Próximo passo</td><td style="padding:8px 12px; vertical-align:top;">Conversa curta com a diretoria</td><td style="padding:8px 12px; vertical-align:top;">Conversa sobre a esteira de projetos</td><td style="padding:8px 12px; vertical-align:top;">Qualificar BIM e coordenação, depois trazer o gestor para a reunião</td></tr>
+  </tbody>
 </table>
+<h3 class="sub" id="pitch-mercado">Ajuste por Mercado</h3>
+<p style="font-size:13px; margin-bottom:10px;">A mesma pergunta de abertura recebe respostas diferentes conforme a maturidade da região. Ajuste o ângulo dos caminhos e do follow-up, não a saudação.</p>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">Mercado</th><th style="padding:9px 12px; text-align:left;">Como costumam resolver</th><th style="padding:9px 12px; text-align:left;">Resposta provável</th><th style="padding:9px 12px; text-align:left;">Ângulo da conversa</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Florianópolis e Curitiba</td><td style="padding:8px 12px; vertical-align:top;">Processos mínimos, sem robustez</td><td style="padding:8px 12px; vertical-align:top;">"Temos alguém interno" ou "o projetista entrega compatibilizado"</td><td style="padding:8px 12px; vertical-align:top;">Dar previsibilidade ao que já existe e mostrar o que ainda escapa para a obra</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Litoral norte de SC</td><td style="padding:8px 12px; vertical-align:top;">Foco em vender, resolve na obra, sem coordenação clara</td><td style="padding:8px 12px; vertical-align:top;">"Ninguém, a gente resolve na obra"</td><td style="padding:8px 12px; vertical-align:top;">Mostrar com exemplo local quanto custa resolver na obra</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">São Paulo</td><td style="padding:8px 12px; vertical-align:top;">Empresas grandes, processos bem desenvolvidos</td><td style="padding:8px 12px; vertical-align:top;">"Temos time e processo"</td><td style="padding:8px 12px; vertical-align:top;">Complementar o time interno e trazer a comparação com o histórico de outros projetos</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Outras regiões</td><td style="padding:8px 12px; vertical-align:top;">Sem informação consolidada</td><td style="padding:8px 12px; vertical-align:top;">Variável</td><td style="padding:8px 12px; vertical-align:top;">Começar pelo ângulo de Florianópolis e registrar o que ouvir</td></tr>
+  </tbody>
+</table>
+<h3 class="sub" id="pitch-cargos">Pitches com Gancho de Empreendimento</h3>
+<h4 class="mini">Estratégica: diretores e sócios</h4>
+<p style="font-size:13px; margin-bottom:10px;">Tom de conversa entre duas pessoas: quem eu sou, por que estou falando com ele e uma pergunta honesta. A prova entra quando ele responder ou no follow-up.</p>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">E-mail 1, abertura
 
-<h3 class="sub" id="pitch-cargos">Pitches por Cargo</h3>
+Assunto: [empreendimento]
 
-<h4 class="mini">Para Estagiário / Analista:</h4>
-<div class="pitch">
-  "Bom dia <strong>[FULANO]</strong>! Muito obrigado por atender, sei que estou te interrompendo.<br><br>
-  Sou [SEU NOME] da Otus Engenharia e preciso de 27 segundos para te explicar como a Otus pode tornar o desenvolvimento de projetos mais <strong>eficiente e previsível</strong>. Faz sentido continuar na linha?<br><br>
-  <strong>(SIM)</strong>A Otus é especialista em gerenciamento e compatibilização de grandes projetos. Nossas soluções facilitam o desenvolvimento de projetos e garantem qualidade: projetos confiáveis, informações assertivas e sem retrabalho em obratudo via BIM. São pontos importantes para você?<br><br>
-  <strong>(SIM)</strong> - Ótimo! Para aprofundar, gostaria de fazer algumas perguntas. Como funciona a gestão de projetos hoje na <strong>[CONSTRUTORA]</strong>?<br><br>
-  <strong>(NÃO)</strong>Entendi, quais são as prioridades de vocês hoje na <strong>[CONSTRUTORA]</strong>?"
-</div>
+Oi [Nome], tudo bem?
 
-<h4 class="mini" style="margin-top:16px;">Para Coordenador / Gerente:</h4>
-<div class="pitch">
-  "Bom dia <strong>[FULANO]</strong>! Muito obrigado por atender, sei que estou te interrompendo.<br><br>
-  Sou [SEU NOME] da Otus Engenharia e preciso de 27 segundos para te explicar como a Otus pode tornar o desenvolvimento de projetos mais <strong>eficiente e previsível</strong>, facilitando sua tomada de decisão e garantindo as datas-chave. Faz sentido continuar na linha?<br><br>
-  <strong>(SIM)</strong>A Otus é especialista em gerenciamento e compatibilização. Geramos valor com projetos confiáveis, informações assertivas e evitando retrabalho em obra via BIM. São pontos importantes para a <strong>[CONSTRUTORA]</strong>?<br><br>
-  <strong>(SIM)</strong>Como funciona a gestão de projetos hoje na <strong>[CONSTRUTORA]</strong>?"
-</div>
+Sou [Seu nome], da Otus. A gente faz o gerenciamento e a compatibilização dos projetos da [Cliente local], aqui em [cidade].
 
-<h4 class="mini" style="margin-top:16px;">Para Diretor:</h4>
-<div class="pitch">
-  "Bom dia <strong>[FULANO]</strong>! Muito obrigado por atender, sei que estou te interrompendo.<br><br>
-  Sou [SEU NOME] da Otus Engenharia e preciso de 27 segundos para te explicar como a Otus pode <strong>reduzir até 5% dos custos de obra</strong>. Faz sentido continuar na linha?<br><br>
-  <strong>(SIM)</strong>A Otus é especialista em gerenciamento e compatibilização de grandes projetos. Nossas soluções focam não só na parte técnica, mas na qualidade do produto imobiliário: projetos confiáveis, informações assertivas e redução de até 5% dos custos com materiais e retrabalho via BIM. São pontos importantes para a <strong>[CONSTRUTORA]</strong>?<br><br>
-  <strong>(SIM)</strong>Como funciona a gestão de projetos hoje na <strong>[CONSTRUTORA]</strong>?"
-</div>
+Vi que vocês estão com o [empreendimento] em andamento e fiquei curiosa para saber como vocês tocam a parte de projetos. Tem alguém do time cuidando disso ou fica com alguma empresa especializada?
+
+Se fizer sentido, te ligo para uma conversa rápida.
+
+Abraço, [Seu nome]</div>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">E-mail 2, follow-up
+
+Assunto: Re: [empreendimento]
+
+[Nome], voltando aqui rapidinho.
+
+Pergunto porque, na [Cliente local], boa parte do que a gente resolveu eram problemas que só iam aparecer na obra. [Resultado em uma frase simples]. Achei que podia ser útil para vocês também.
+
+Consegue 45 minutos na semana que vem?</div>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">WhatsApp
+
+Oi [Nome], tudo bem? Aqui é [Seu nome], da Otus. A gente cuida dos projetos da [Cliente local], aqui em [cidade]. Vi o [empreendimento] de vocês e queria te perguntar uma coisa: a compatibilização dos projetos fica com o time de vocês ou com alguma empresa especializada?</div>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Abertura de ligação
+
+"Oi [Nome], tudo bem? Aqui é [Seu nome], da Otus. Vou ser rápida. A gente faz o gerenciamento e a compatibilização dos projetos da [Cliente local]. Vi o [empreendimento] de vocês e fiquei curiosa: como vocês pensaram a compatibilização do projeto?"</div>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Caminhos depois da abertura:</strong></p>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;">"A gente faz internamente": "Legal. E tem dado conta ou ainda escapa alguma coisa para a obra?" Se escapa: "Quando escapa, costuma pesar no orçamento?"</li>
+  <li style="margin-bottom:6px;">"O projetista já entrega compatibilizado" ou "contratamos uma empresa": "E como tem funcionado? Os problemas param no projeto ou alguns ainda aparecem na obra?" Sem criticar a solução atual.</li>
+  <li style="margin-bottom:6px;">"Ainda não pensamos nisso" ou "a gente resolve na obra": "É bem comum aqui na região. Quando aparece na obra, costuma virar aditivo ou retrabalho?"</li>
+  <li style="margin-bottom:6px;">Convite (depois de qualquer caminho): perguntar se os projetos são em BIM e chamar: "Vale a gente sentar 45 minutos? Te mostro o que fizemos na [Cliente local] e você vê se faz sentido para o [empreendimento]."</li>
+  <li style="margin-bottom:6px;">"Não sou eu que cuido disso": "Quem do teu time fica mais perto disso no dia a dia?" Pegar o contato e seguir com o pitch tático.</li>
+</ul>
+<h4 class="mini">Tática: gerentes e coordenadores</h4>
+<p style="font-size:13px; margin-bottom:10px;">O gerente sente a dor na rotina: projetista atrasado, reunião que não fecha decisão, obra ligando com dúvida. A pergunta fala de quem cobra e decide; os caminhos falam de cronograma e equipe.</p>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">E-mail 1, abertura
+
+Assunto: projetos do [empreendimento]
+
+Oi [Nome], tudo bem?
+
+Sou [Seu nome], da Otus. A gente faz o gerenciamento e a compatibilização dos projetos da [Cliente local], aqui em [cidade], trabalhando junto com o time de projetos deles.
+
+Vi que vocês estão com o [empreendimento] em [fase] e fiquei curiosa para saber como funciona a esteira de projetos aí. A compatibilização fica com o time de vocês ou com uma empresa especializada?
+
+Se fizer sentido, te ligo para uma conversa rápida.
+
+Abraço, [Seu nome]</div>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">E-mail 2, follow-up
+
+Assunto: Re: projetos do [empreendimento]
+
+[Nome], voltando aqui.
+
+O que mais ouço de gerentes de projetos é que a semana vai embora cobrando projetista e respondendo dúvida da obra. Na [Cliente local], a gente ficou com essa cobrança e com as reuniões entre disciplinas, e o time deles ficou com as decisões de produto. [Resultado em uma frase simples].
+
+Consegue 45 minutos na semana que vem para eu entender como funciona aí?</div>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">WhatsApp
+
+Oi [Nome], tudo bem? Aqui é [Seu nome], da Otus. A gente cuida do gerenciamento e da compatibilização dos projetos da [Cliente local]. Vi o [empreendimento] de vocês e queria te perguntar uma coisa: a compatibilização fica com o time de vocês ou com uma empresa especializada?</div>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Abertura de ligação
+
+"Oi [Nome], tudo bem? Aqui é [Seu nome], da Otus. Vou ser rápida. A gente faz o gerenciamento e a compatibilização dos projetos da [Cliente local]. Vi o [empreendimento] de vocês e queria entender uma coisa: hoje, quem cobra os projetistas e fecha as decisões entre as disciplinas aí?"</div>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Caminhos depois da abertura:</strong></p>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;">"Sou eu" ou "o time interno": "E tem dado tempo? O que mais toma a semana, cobrar projetista ou responder a obra?" Se aparecer sobrecarga: "Isso já atrasou alguma etapa da obra?"</li>
+  <li style="margin-bottom:6px;">"Uma empresa especializada" ou "o projetista": "E como tem funcionado? Os problemas param no projeto ou alguns ainda chegam na obra?" Se ainda chega, contar o caso das duas torres em Itapema (35 disciplinas, 450 apontamentos e redesenho do produto em quatro meses).</li>
+  <li style="margin-bottom:6px;">"Ninguém, a gente vai resolvendo": "Bem comum. E quando a obra liga com dúvida, quem responde?"</li>
+  <li style="margin-bottom:6px;">Convite: perguntar se os projetos são em BIM e chamar: "Vale a gente sentar 45 minutos? Te mostro como funciona na [Cliente local], onde a gente trabalha junto com o time deles."</li>
+  <li style="margin-bottom:6px;">"Não temos projeto agora": "Sem problema. A melhor hora de conversar é antes de contratar os complementares do próximo." Seguir para nutrição.</li>
+  <li style="margin-bottom:6px;">"Isso não é comigo": perguntar quem cuida e seguir com o pitch da persona certa.</li>
+</ul>
+<h4 class="mini">Operacional: analistas e engenheiros</h4>
+<p style="font-size:13px; margin-bottom:10px;">Quem executa vive o retrabalho. Essa persona é influenciadora: o objetivo é qualificar BIM e coordenação e, a partir dela, levar o gestor para a reunião.</p>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">E-mail 1, abertura
+
+Assunto: projetos do [empreendimento]
+
+Oi [Nome], tudo bem?
+
+Sou [Seu nome], da Otus. A gente cuida da compatibilização e do gerenciamento dos projetos da [Cliente local], aqui em [cidade].
+
+Vi que você acompanha os projetos do [empreendimento] e queria te perguntar uma coisa: os projetos de vocês já são em BIM? E a compatibilização fica com vocês ou com uma empresa especializada?
+
+Abraço, [Seu nome]</div>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">E-mail 2, follow-up
+
+Assunto: Re: projetos do [empreendimento]
+
+[Nome], voltando aqui.
+
+Num empreendimento de sete torres que a gente gerenciou, 70% dos 1.710 apontamentos não eram interferência entre disciplinas, ou seja, não apareceriam numa checagem só de software. Por isso a gente trabalha com um checklist de mais de 1.000 itens.
+
+Se fizer sentido, marcamos 45 minutos com você e o [gestor] para entender como está aí.</div>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">WhatsApp
+
+Oi [Nome], tudo bem? Aqui é [Seu nome], da Otus. A gente cuida da compatibilização e do gerenciamento dos projetos da [Cliente local]. Uma dúvida rápida: os projetos do [empreendimento] já estão sendo feitos em BIM?</div>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Abertura de ligação
+
+"Oi [Nome], tudo bem? Aqui é [Seu nome], da Otus. Vou ser rápida. A gente cuida da compatibilização dos projetos da [Cliente local]. Vi que você acompanha os projetos do [empreendimento]: como vocês fazem a compatibilização hoje, fica com vocês ou com uma empresa especializada?"</div>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Caminhos depois da abertura:</strong></p>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;">"A gente mesmo faz": "E como tem sido? Dá para pegar tudo antes ou alguma coisa ainda chega na obra?" Se chega, perguntar se os projetos são em BIM e contar o caso das sete torres.</li>
+  <li style="margin-bottom:6px;">"Uma empresa especializada" ou "o projetista": "E como tem funcionado? Ela pega definição e norma ou fica mais na interferência entre os modelos?"</li>
+  <li style="margin-bottom:6px;">Escalonamento (sempre): "Para a conversa render, quem mais participa da decisão sobre coordenação e compatibilização aí? Faz sentido trazermos [gestor] para uma conversa de 45 minutos?" Sem gerente na empresa, o próximo nível é a diretoria.</li>
+  <li style="margin-bottom:6px;">"Isso não é comigo": "Sem problema. Quem é a melhor pessoa para conversar sobre os projetos do [empreendimento]?" Registrar o novo contato no Pipedrive.</li>
+</ul>
+<h3 class="sub" id="pitch-fria">Prospecção Fria: sem Gancho de Empreendimento</h3>
+<p style="font-size:13px; margin-bottom:10px;">Sem sinal de empreendimento, o contexto sai do perfil da conta: cidade, padrão do produto e cargo. O gancho vira a proximidade com um [Cliente local] da mesma região. Personalização mínima antes de enviar: [cidade], [padrão] (do site da empresa) e [Cliente local]. Se não houver empreendimento em desenvolvimento, plante a semente e siga para nutrição, sem aprofundar timing. No follow-up, use o E-mail 2 da persona trocando [empreendimento] por "os projetos de vocês".</p>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Estratégica, e-mail
+
+Assunto: projetos da [Empresa]
+
+Oi [Nome], tudo bem?
+
+Sou [Seu nome], da Otus. A gente faz o gerenciamento e a compatibilização dos projetos de algumas incorporadoras aqui de [cidade], como a [Cliente local].
+
+Estou conversando com diretores da região para entender como cada empresa toca a parte de projetos. Vocês têm alguém cuidando disso internamente ou trabalham com uma empresa especializada?
+
+Se topar uma conversa rápida, te ligo na hora que for melhor para você.
+
+Abraço, [Seu nome]</div>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Estratégica, WhatsApp
+
+Oi [Nome], tudo bem? Aqui é [Seu nome], da Otus. A gente cuida dos projetos de algumas incorporadoras aqui de [cidade], como a [Cliente local]. Posso te fazer uma pergunta rápida sobre como vocês tocam a parte de projetos aí?</div>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Tática, e-mail
+
+Assunto: projetos da [Empresa]
+
+Oi [Nome], tudo bem?
+
+Sou [Seu nome], da Otus. A gente faz o gerenciamento e a compatibilização dos projetos de algumas incorporadoras aqui de [cidade], como a [Cliente local], trabalhando junto com o time de projetos delas.
+
+Queria entender como funciona aí: hoje, quem cobra os projetistas e fecha as decisões entre as disciplinas é o time de vocês ou uma empresa especializada?
+
+Se topar uma conversa rápida, te ligo na hora que for melhor para você.
+
+Abraço, [Seu nome]</div>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Tática, WhatsApp
+
+Oi [Nome], tudo bem? Aqui é [Seu nome], da Otus. A gente cuida dos projetos de algumas incorporadoras aqui de [cidade], como a [Cliente local]. Queria te perguntar uma coisa: a compatibilização dos projetos de vocês fica com o time interno ou com uma empresa especializada?</div>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Operacional, e-mail
+
+Assunto: projetos da [Empresa]
+
+Oi [Nome], tudo bem?
+
+Sou [Seu nome], da Otus. A gente cuida da compatibilização e do gerenciamento dos projetos de algumas incorporadoras aqui de [cidade], como a [Cliente local].
+
+Vi que você cuida dos projetos na [Empresa] e queria te perguntar uma coisa: vocês já trabalham em BIM? E a compatibilização fica com vocês ou com uma empresa especializada?
+
+Abraço, [Seu nome]</div>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Operacional, WhatsApp
+
+Oi [Nome], tudo bem? Aqui é [Seu nome], da Otus. A gente cuida da compatibilização dos projetos de algumas incorporadoras aqui de [cidade], como a [Cliente local]. Uma dúvida rápida: os projetos da [Empresa] já são feitos em BIM?</div>
+<h3 class="sub" id="pitch-checklist">Checklist e Como Refinar os Pitches</h3>
+<p style="font-size:13px; margin-bottom:10px;">Antes de enviar, leia cada frase e pergunte: isso poderia ser enviado para qualquer empresa? Se sim, falta contexto.</p>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;">A mensagem soa como conversa: quem você é, o cliente local e uma pergunta. Nenhum dado, frase de efeito ou apresentação de serviço no primeiro toque.</li>
+  <li style="margin-bottom:6px;">Há contexto real daquela conta, e não um elogio genérico.</li>
+  <li style="margin-bottom:6px;">A pergunta investiga como a empresa resolve hoje, sem dizer que a Otus é melhor.</li>
+  <li style="margin-bottom:6px;">A persona certa recebe a pergunta certa: diretoria fala de obra e orçamento, gestão fala de quem cobra e decide, quem executa fala de BIM e compatibilização.</li>
+  <li style="margin-bottom:6px;">O [Cliente local] é da região do prospect e tem nome liberado.</li>
+  <li style="margin-bottom:6px;">O serviço aparece como "gerenciamento de projetos" ou "gerenciamento e compatibilização de projetos", nunca como gestão de projetos ou gerenciamento de projetos em BIM.</li>
+  <li style="margin-bottom:6px;">Nenhuma palavra evitada: consultoria, clash, eliminar, garantir, blindar, poupar, todas as disciplinas, diferenciado.</li>
+  <li style="margin-bottom:6px;">Nenhum travessão, e todo número vem do banco de provas.</li>
+  <li style="margin-bottom:6px;">Se a mensagem foi escrita com ajuda de IA, frases artificiais e elogios vazios foram retirados.</li>
+  <li style="margin-bottom:6px;">A mensagem termina com um único próximo passo.</li>
+</ul>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Pode mudar:</strong> o assunto do e-mail, o gancho, o jeito de fazer a pergunta, o cliente local e a prova do follow-up. <strong>Não muda:</strong> a estrutura AIDA, o tom de conversa, uma pergunta por mensagem, a qualificação só de BIM e coordenação e o vocabulário. Teste uma coisa por vez, no mesmo grupo de contas parecidas, registre no Pipedrive a persona e a variação usada e leve ao coordenador o que gerar mais conexões de forma consistente.</p>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">O que acontece</th><th style="padding:9px 12px; text-align:left;">O que revisar</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Ninguém responde</td><td style="padding:8px 12px; vertical-align:top;">A lista (perfil e sinais da conta) e a mensagem (gancho e canal)</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Responde, mas não reconhece o problema</td><td style="padding:8px 12px; vertical-align:top;">A pergunta usada com aquela persona</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Reconhece o problema, mas diz que não é com ele</td><td style="padding:8px 12px; vertical-align:top;">A persona: subir ou descer de cargo na conta</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Já tem solução e não vê motivo para mudar</td><td style="padding:8px 12px; vertical-align:top;">A pergunta sobre a solução atual e a prova usada</td></tr>
+  </tbody>
+</table>
 
 <!-- ===================== CONVERSAS QUE CONVERTEM ===================== -->
 <h2 class="section-title" id="conversas">Conversas que Convertem</h2>
@@ -843,7 +1342,7 @@ Acha justo?"</div>
   <div class="step"><div class="step-num">2</div><div class="step-body"><strong>Terceiros convencem mais que a Otus.</strong> Nas pesquisas de confiança, "clientes como eu" aparecem com 80 e o dono do negócio com 58. Quando o lead pergunta "quem já fez isso?", o melhor argumento é um cliente da mesma região, conferido na aba <a href="Clientes%20-%20Otus%20Engenharia.html">Clientes</a>, e não a Otus falando dela mesma.</div></div>
   <div class="step"><div class="step-num">3</div><div class="step-body"><strong>Traduza o técnico em algo que o decisor sente.</strong> Se o decisor precisa pesquisar o que o termo significa, o interesse morre. Troque "compatibilização entre disciplinas" por "o que só aparece na obra e custa caro". Dono pensa em margem e risco, gerente de projetos em facilitar o trabalho, obra em retrabalho.</div></div>
   <div class="step"><div class="step-num">4</div><div class="step-body"><strong>Programa, não campanha.</strong> Constância vence explosão. A cadência já é um programa: não desista no segundo toque e troque o gancho a cada contato, em vez de repetir a mesma mensagem.</div></div>
-  <div class="step"><div class="step-num">5</div><div class="step-body"><strong>Conversa é de mão dupla.</strong> Quase ninguém responde a comentários e mensagens diretas. Responder rápido e com contexto é uma vantagem que não custa nada. Para inbound, a regra de abordar em até 1 hora continua valendo.</div></div>
+  <div class="step"><div class="step-num">5</div><div class="step-body"><strong>Conversa é de mão dupla.</strong> Quase ninguém responde a comentários e mensagens diretas. Responder rápido e com contexto é uma vantagem que não custa nada. Para inbound, o primeiro contato é em até 2 horas úteis, e o ideal é na hora.</div></div>
 </div>
 
 <h3 class="sub" id="conv-ganchos">Ganchos por Perfil de Lead</h3>
@@ -853,8 +1352,8 @@ Acha justo?"</div>
     <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">Perfil</th><th style="padding:9px 12px; text-align:left;">O que sente</th><th style="padding:9px 12px; text-align:left;">Gancho em uma frase</th><th style="padding:9px 12px; text-align:left;">Apoio possível (confirmar documento)</th></tr>
   </thead>
   <tbody>
-    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Dono, diretor, CEO</td><td style="padding:8px 12px; vertical-align:top;">Margem e risco</td><td style="padding:8px 12px; vertical-align:top;">Onde a margem do empreendimento se perde antes da obra</td><td style="padding:8px 12px; vertical-align:top;">Decisões no projeto custam 100 vezes menos que em obra; até 5% de redução nos custos diretos de obra</td></tr>
-    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Gerente de projetos, coordenador</td><td style="padding:8px 12px; vertical-align:top;">Facilitar o trabalho e ter quem feche as interferências</td><td style="padding:8px 12px; vertical-align:top;">Quem fecha as interferências entre disciplinas hoje</td><td style="padding:8px 12px; vertical-align:top;">Mais de 800 verificações e experiência em mais de 250 projetos, como complemento ao time interno</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Dono, diretor, CEO</td><td style="padding:8px 12px; vertical-align:top;">Margem e risco</td><td style="padding:8px 12px; vertical-align:top;">Onde a margem do empreendimento se perde antes da obra</td><td style="padding:8px 12px; vertical-align:top;">Resolver na obra custa de 10 a 50 vezes mais do que decidir no projeto</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Gerente de projetos, coordenador</td><td style="padding:8px 12px; vertical-align:top;">Facilitar o trabalho e ter quem feche as interferências</td><td style="padding:8px 12px; vertical-align:top;">Quem fecha as interferências entre disciplinas hoje</td><td style="padding:8px 12px; vertical-align:top;">Checklist de mais de 1.000 itens e mais de 250 projetos coordenados, como complemento ao time interno</td></tr>
     <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Engenheiro de obra</td><td style="padding:8px 12px; vertical-align:top;">Retrabalho</td><td style="padding:8px 12px; vertical-align:top;">O que só aparece quando a obra começa</td><td style="padding:8px 12px; vertical-align:top;">Report Otus 2026, com 81 mil problemas de projeto em quase 200 empreendimentos</td></tr>
     <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Suprimentos</td><td style="padding:8px 12px; vertical-align:top;">Mudança de projeto que chega depois da compra</td><td style="padding:8px 12px; vertical-align:top;">Material comprado e refeito por projeto que mudou</td><td style="padding:8px 12px; vertical-align:top;">Report Otus 2026</td></tr>
     <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Comercial e lançamento</td><td style="padding:8px 12px; vertical-align:top;">Prazo</td><td style="padding:8px 12px; vertical-align:top;">Quando o prazo de lançamento aperta o projeto</td><td style="padding:8px 12px; vertical-align:top;">Cliente da mesma região, conferido na aba Clientes</td></tr>
@@ -881,12 +1380,12 @@ Acha justo?"</div>
 
 <h4 class="mini">5. Gancho para dono ou diretor</h4>
 <p style="font-size:13px; margin-bottom:10px;">Curta, falando de custo, margem e risco.</p>
-<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">[Nome], uma conta que costuma abrir conversa com quem decide: uma decisão tomada no projeto chega a custar 100 vezes menos que a mesma decisão tomada na obra. A [Empresa] consegue medir hoje quanto retrabalho chega à obra?</div>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">[Nome], uma conta que costuma abrir conversa com quem decide: resolver um problema de projeto na obra custa de 10 a 50 vezes mais do que decidir no projeto. A [Empresa] consegue medir hoje quanto retrabalho chega à obra?</div>
 
 <h4 class="mini">6. Resposta a "fazemos internamente"</h4>
 <p style="font-size:13px; margin-bottom:10px;">Estrutura aprovada: apoio técnico pontual, sem substituir o time, com a imagem "Coordenação interna x externa" e uma pergunta de convite. Complementa a objeção de <a href="#obj-internalizacao">Internalização</a>.</p>
 <div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Faz sentido, [Nome]. Boa parte das empresas que atendemos tem time interno estruturado, e a Otus entra como apoio técnico pontual, sem substituir ninguém. Te mando uma imagem que mostra como isso funciona quando já existe time interno. Vale uma conversa com o Executivo de Contas para ele te mostrar onde esse apoio costuma encaixar? Qual dia da semana que vem fica melhor?</div>
-<div class="obs"><strong>Para dono ou diretor:</strong> troque o meio da mensagem por "o apoio pontual pode reduzir até 5% dos custos diretos de obra" e mantenha a pergunta final.</div>
+<div class="obs"><strong>Para dono ou diretor:</strong> troque o meio da mensagem por "num residencial de 93 mil m² em SC, uma única viga corrigida no estudo preliminar valeu quase R$ 300 mil" e mantenha a pergunta final.</div>
 
 <h4 class="mini">7. Lead que responde pouco</h4>
 <p style="font-size:13px; margin-bottom:10px;">Pergunta aberta que pede mês, prazo ou dia, nunca sim ou não.</p>
@@ -951,7 +1450,7 @@ Esse tipo de interferência chegou a aparecer em algum empreendimento da [Empres
 <h3 class="sub" id="conv-resposta">Responder Rápido</h3>
 <p style="font-size:13px; margin-bottom:10px;">Quem responde rápido e com contexto já sai na frente, porque a gestão de comentários, mensagens diretas e menções é a tarefa que menos profissionais fazem.</p>
 <ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
-  <li style="margin-bottom:6px;"><strong>Inbound:</strong> abordar em até 1 hora após a conversão.</li>
+  <li style="margin-bottom:6px;"><strong>Inbound:</strong> primeiro contato em até 2 horas úteis (o ideal é na hora); passou disso, o lead vai para a outra pré-venda.</li>
   <li style="margin-bottom:6px;"><strong>Lead que respondeu:</strong> responder no mesmo dia útil, com um comentário sobre o que ele disse e uma pergunta. Essa janela é uma sugestão para testar, a confirmar com a liderança de pré-vendas.</li>
   <li style="margin-bottom:6px;"><strong>Comentários e mensagens em conteúdo da Otus:</strong> quando alguém comentar ou mandar mensagem a partir de um post, evento ou vídeo, responda com contexto e leve a conversa para o canal em que o lead preferir, como uma preferência natural e não como uma restrição.</li>
   <li style="margin-bottom:6px;"><strong>Avise o marketing</strong> quando um conteúdo gerar conversa. É assim que o marketing aprende o que funciona.</li>
@@ -997,7 +1496,7 @@ Esse tipo de interferência chegou a aparecer em algum empreendimento da [Empres
     <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Só 26% dos profissionais de social media cuidam de comentários e 18% de mensagens diretas</td><td style="padding:8px 12px; vertical-align:top;">Justifica a rotina de resposta rápida. Apenas contexto</td></tr>
   </tbody>
 </table>
-<div class="atencao"><strong>Dados da Otus que precisam de documento na central antes de ir para o lead:</strong> decisões no projeto custam 100 vezes menos que em obra, até 5% de redução nos custos diretos de obra, mais de 800 verificações, experiência em mais de 250 projetos e 81 mil problemas de projeto em quase 200 empreendimentos no Report Otus 2026.</div>
+<div class="atencao"><strong>Dados da Otus que precisam de documento na central antes de ir para o lead:</strong> resolver na obra custa de 10 a 50 vezes mais do que decidir no projeto, checklist de mais de 1.000 itens, mais de 250 projetos coordenados para mais de 120 incorporadoras e 81 mil problemas de projeto em quase 200 empreendimentos no Report Otus 2026.</div>
 
 <!-- ===================== 8. MAPA DE OBJEÇÕES ===================== -->
 <h2 class="section-title" id="coordenacao">Geração de Valor - COORDENAÇÃO</h2>
@@ -1327,227 +1826,156 @@ Esse tipo de interferência chegou a aparecer em algum empreendimento da [Empres
 
 <!-- ===================== 7. PITCH DA OTUS + ESCALADA ===================== -->
 <h2 class="section-title" id="objecoes">Mapa de Objeções</h2>
-
-<div class="obs">Ao encontrar uma objeção, identifique a categoria e use a argumentação correspondente. Sempre busque a <strong>objeção raiz</strong> - o primeiro "não" raramente é o motivo real.</div>
-
-<h3 class="sub" id="obj-concorrente">Concorrente</h3>
-<div class="obj-cat">
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Nosso arquiteto é responsável pela compatibilização</p>
-    <p class="obj-arg">O arquiteto só verifica clashs e não traz melhorias arquitetônicas. Analisa apenas se não impacta o projeto deleconflito de interesse. O erro aparece na obra.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Nossos projetistas já entregam compatibilizado (fazem todas as disciplinas)</p>
-    <p class="obj-arg">Nossa compatibilização vai além do que projetistas fazemé mais completa. Temos muitos clientes que contratam escritórios multidisciplinares. Além de tudo que a coordenação resolve.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Já contratamos outra empresa que faz o que vocês fazem</p>
-    <p class="obj-arg">Perguntar qual empresa e focar no ponto fraco do concorrente. Perguntar se estão satisfeitos ou se pode melhorar. Sugerir segunda visão para comparar.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Já temos gerenciadora de projetos (gerenciamento de obra / planejamento e orçamento)</p>
-    <p class="obj-arg">Entender se a incorporadora é responsável pelo custo da obra. Nesse formato, a gerenciadora não vai "apontar os próprios erros" de projetos - não consegue garantir economia e qualidade ao mesmo tempo. Quem se propõe a fazer muitas coisas ao mesmo tempo pode ter problema de qualidade sem equipe especializada.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">É minha primeira contratação, vou contratar o concorrente por preço</p>
-    <p class="obj-arg">Perguntar: se fosse o mesmo valor, quem contrataria? Se for a Otus, questionar por quê para entender o que valoriza. Quem procura só preço não fecha com a gentefechamos com quem busca qualidade técnica. Podemos reduzir escopo se necessário.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Valor muito acima do concorrente com o mesmo escopo</p>
-    <p class="obj-arg">Se o concorrente está muito mais barato, está investindo menos no seu projeto. Se fosse o mesmo valor, quem contrataria? Podemos reduzir escopo, mas serviço integral garante qualidade máxima.</p>
-  </div>
+<p style="font-size:13px; margin-bottom:10px;">Objeção não se rebate, se contorna. Rebater vira um jogo de tênis: cada rebatida põe o cliente mais na defensiva. Na pré-venda, o objetivo é conquistar a reunião e a confiança, não vencer a discussão. Sempre busque a objeção raiz: o primeiro "não" raramente é o motivo real.</p>
+<h3 class="sub" id="obj-contorno">Passo a Passo para Contornar</h3>
+<div class="steps">
+  <div class="step"><div class="step-num">1</div><div class="step-body"><strong>Acate.</strong> Agradeça e aceite o que a pessoa disse: "Entendi, obrigada pelo retorno."</div></div>
+  <div class="step"><div class="step-num">2</div><div class="step-body"><strong>Explore, sem pressa.</strong> "Queria entender um pouco mais: por que vocês tomaram essa decisão?" Aqui é só perguntar e ouvir.</div></div>
+  <div class="step"><div class="step-num">3</div><div class="step-body"><strong>Valide.</strong> "Entendo a decisão; já tive clientes que passaram pela mesma situação." O cliente precisa sentir que você o entende.</div></div>
+  <div class="step"><div class="step-num">4</div><div class="step-body"><strong>Peça licença.</strong> "Já vi situações assim resolvidas de outra forma, às vezes com resultado melhor. Posso te contar?"</div></div>
+  <div class="step"><div class="step-num">5</div><div class="step-body"><strong>Apresente seu ponto de vista.</strong> Com a confiança construída, a chance de ele absorver é maior. Não é garantia, mas é a melhor chance.</div></div>
 </div>
+<div class="obs">Adapte as respostas ao seu jeito de falar e a cada cliente: texto copiado soa como robô. Deu certo com um cliente? Registre para usar de novo.</div>
+<h3 class="sub" id="obj-agendamento">Objeções da Pré-venda: Caso a Caso</h3>
+<h4 class="mini" id="obj-silencio">A01. "Quando conseguir entro em contato." Ou some: visualiza e não responde</h4>
+<p style="font-size:13px; margin-bottom:10px;"><em>Variações: "Eu prefiro te sinalizar quando eu tiver disponível." / "Me desculpe, é a correria, não é falta de interesse."</em></p>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Pergunte primeiro:</strong> quando a pessoa responder, mesmo seco: "Imagino que a prioridade mudou. Hoje quem cuida da compatibilização aí, vocês mesmos ou algum escritório?"</p>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Primeiro toque (até 3 linhas): "[Nome], vi o [empreendimento] em [cidade]. A gente cuida da compatibilização dos projetos para incorporadoras como a [Empresa]. Vocês já estão contratando projeto para o próximo?"
 
-<h3 class="sub" id="obj-internalizacao">Internalização</h3>
-<div class="obj-cat">
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Fazemos / Queremos fazer gestão em BIM internamente</p>
-    <p class="obj-arg">Puxar os entregáveis da Otus e questionar como fazem os principais pontos. Não queremos substituir ninguémqueremos deixar mais eficiente. A Otus traz expertise de mais de 250 projetos. Porque não ter esse benefício já no próximo projeto aprendendo com a Otus?</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Já temos responsáveis pela compatibilização internamente</p>
-    <p class="obj-arg">A Otus possui checklist com mais de 800 verificações, englobando categorias normativas, técnicas, sugestão de melhoria, qualidade de informação, padrão construtivo, material comercial etc.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Estamos buscando uma consultoria para fazer internamente</p>
-    <p class="obj-arg">Consultoria dura no mínimo 6 meses fora a curva de aprendizado (tempo de adoção, disponibilidade dos funcionários, rotatividade, custo de ferramentas). No gerenciamento, o custo fica dentro do projeto específico e o ROI fica direto na Otus.</p>
-  </div>
-</div>
+Encerramento: "[Nome], não quero insistir. Faz sentido conversarmos sobre o [empreendimento] este mês, ou deixo para [mês]?"</div>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;"><strong>Se não avançar:</strong> no máximo 2 mensagens por semana. Todo lead sem resposta recebe ligação (celular e fixo). Tente uma segunda pessoa da conta. Depois de 15 a 20 dias sem resposta (ou 2 a 3 semanas de silêncio de quem já respondeu), break-off curto e Lost com o motivo certo.</li>
+  <li style="margin-bottom:6px;"><strong>O que pode estar por trás:</strong> quase sempre esconde outra objeção (interno, diretoria, já tem fornecedor): o cliente prefere não responder a dizer não. Muitas vezes é só agenda. É a causa de cerca de 65% das perdas.</li>
+  <li style="margin-bottom:6px;"><strong>Evite:</strong> "Só passando para lembrar." "Conseguiu ver minha mensagem?" Mensagem com mais de 3 linhas. Template de reativação com nome trocado.</li>
+</ul>
+<h4 class="mini">A02. "Não temos projeto agora."</h4>
+<p style="font-size:13px; margin-bottom:10px;"><em>Variações: "Contratação dos projetistas só para o ano que vem." / "Todas as equipes já estão contratadas."</em></p>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Pergunte primeiro:</strong> "O que precisa acontecer para virar o momento: produto definido, arquiteto contratado, aprovação?" "Qual é o próximo empreendimento, e em que mês vocês começam a contratar projeto?"</p>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Entendi. Qual é o próximo empreendimento que deve sair do papel, e em que mês vocês começam a contratar arquitetura e complementares? A compatibilização rende mais quando a gente entra antes do primeiro protocolo na prefeitura, porque ainda dá para mudar sem custo. Posso te procurar em [mês, uns 30 dias antes]?</div>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;"><strong>Se não avançar:</strong> registre no Pipedrive empreendimento, etapa e mês, e deixe a próxima atividade nessa data. Se há projeto em andamento, o vendedor pode oferecer compatibilização por etapa.</li>
+  <li style="margin-bottom:6px;"><strong>O que pode estar por trás:</strong> entre um lançamento e outro não há o que comprar. Na maioria das vezes é verdade, então não adianta argumentar: o trabalho é descobrir a data.</li>
+  <li style="margin-bottom:6px;"><strong>Evite:</strong> "Fico à disposição" sem data. "Posso te mandar uma proposta para vocês irem vendo." Estimativa de valor.</li>
+</ul>
+<h4 class="mini" id="obj-internalizacao">A03. "A gente faz isso internamente."</h4>
+<p style="font-size:13px; margin-bottom:10px;"><em>Variações: "Sim, damos conta. Às vezes aperta, mas conseguimos ajustar." / "A empresa tem a cultura de ter times internos."</em></p>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Pergunte primeiro:</strong> "Quando entram dois lançamentos juntos, quem absorve o pico?" "Quantos empreendimentos esse time toca ao mesmo tempo hoje?"</p>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Faz sentido, muitas incorporadoras que atendemos têm equipe própria. A gente não entra no lugar do seu time: o modelo que mais funciona é um coordenador de vocês cuidando de todas as obras e a Otus como sala técnica em cada projeto, cobrando os projetistas e trazendo cada decisão já analisada. Quem decide continua sendo vocês. Vale 45 minutos com o especialista olhando o [empreendimento]?</div>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;"><strong>Se não avançar:</strong> com pico ou falha na obra, reunião com o decisor. Sem isso, ofereça uma camada extra (apoio em pico, segundo olhar) e nutrição com gatilho (mais lançamentos, saída de pessoa-chave). Se quem responde é o coordenador, busque o gerente ou diretor de engenharia.</li>
+  <li style="margin-bottom:6px;"><strong>O que pode estar por trás:</strong> quem atende costuma ser a própria pessoa que compatibiliza: a Otus soa como "vou fazer o seu trabalho". A objeção é real, mas a equipe estoura quando entram dois lançamentos juntos.</li>
+  <li style="margin-bottom:6px;"><strong>Evite:</strong> Rebater. "A gente faz melhor que o seu time." "Vocês vão economizar uma pessoa." Percentual de clientes com equipe interna (número não validado). Perguntas de dados internos em sequência: soa como auditoria.</li>
+</ul>
+<h4 class="mini">A04. "Já temos fornecedor." Ou: "o arquiteto já compatibiliza"</h4>
+<p style="font-size:13px; margin-bottom:10px;"><em>Variações: "Já temos contratado a [concorrente] em todos os projetos, mas temos projetos para o ano que vem." / "Já temos gerenciadora."</em></p>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Pergunte primeiro:</strong> "A compatibilização está dentro do contrato da arquitetura ou é separada? Vale só para este empreendimento ou para os próximos também?"</p>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Ótimo que vocês já têm alguém. Me ajuda a entender: a compatibilização está dentro do contrato da arquitetura ou é separada? E se você pudesse mudar uma coisa no que recebe hoje, o que seria?
 
-<div class="obs"><strong>Mensagem pronta para essa objeção:</strong> veja o modelo 6 em <a href="#conv-modelos">Conversas que Convertem</a>.</div>
+Se o arquiteto compatibiliza: "Quando o arquiteto compatibiliza, quem revisa o que ele mesmo projetou?"</div>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;"><strong>Se não avançar:</strong> com dor ("não funcionou muito bem"), reunião com o decisor. Satisfeito: nutrição com o vencimento do contrato e o próximo empreendimento registrados, pedindo para entrar na concorrência do próximo.</li>
+  <li style="margin-bottom:6px;"><strong>O que pode estar por trás:</strong> a compatibilização já foi comprada de uma empresa, de uma gerenciadora ou no pacote da arquitetura. Cliente satisfeito: o alvo é o próximo contrato, não este.</li>
+  <li style="margin-bottom:6px;"><strong>Evite:</strong> Criticar o fornecedor atual. "A gente é mais completo que a [concorrente]." Citar o preço do concorrente.</li>
+</ul>
+<h4 class="mini">A05. "Quem decide é a diretoria."</h4>
+<p style="font-size:13px; margin-bottom:10px;"><em>Variações: "Deixa eu abordar esse assunto com a diretoria e te retorno." / "Via analista não rola."</em></p>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Pergunte primeiro:</strong> "Além de você, quem aprova (nome e cargo), e como foi a última vez que vocês contrataram um fornecedor de projeto?"</p>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Faz sentido, uma decisão desse tamanho passa pela diretoria. Para esse tipo de contratação, vocês costumam decidir junto com quem? Me conta o cargo e como essa pessoa decide. Assim a gente já prepara a reunião para ela estar, e você não tem que repassar.</div>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;"><strong>Se não avançar:</strong> agende a descoberta com o decisor mapeado (nome, cargo, como decide). Se o contato não quer levar, ofereça um resumo de uma página para o decisor. Busque no LinkedIn o gerente ou diretor de engenharia.</li>
+  <li style="margin-bottom:6px;"><strong>O que pode estar por trás:</strong> quem atende quase nunca assina. Sem o decisor na conversa antes da decisão de preço, o negócio fecha cerca de 8%; com ele, cerca de 24%.</li>
+  <li style="margin-bottom:6px;"><strong>Evite:</strong> "Nosso diretor vai junto" se não for verdade. "A gente manda a proposta e você apresenta para ele."</li>
+</ul>
+<h4 class="mini">A06. "Nossos projetos são em CAD/2D." Ou: "vocês fazem a modelagem?"</h4>
+<p style="font-size:13px; margin-bottom:10px;"><em>Variações: "Se não tivermos os projetos em BIM vocês não trabalham mesmo?" / "A compatibilização hoje é em CAD, pretendemos migrar."</em></p>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Pergunte primeiro:</strong> "Quais disciplinas já chegam em BIM ou em IFC, e quais ainda vêm em DWG?"</p>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Tranquilo, muita incorporadora está nessa transição. A gente trabalha sobre o modelo 3D e não faz a modelagem. Se arquitetura, estrutura e instalações vierem em modelo, já dá para começar. Se estiver tudo em CAD, te indico quem modela e a gente volta a conversar quando o próximo for contratado em BIM.</div>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;"><strong>Se não avançar:</strong> faça o mapa de disciplinas antes da descoberta. BIM parcial não é exclusão. Tudo em 2D e sem intenção de migrar: recuse com clareza, indique parceiro de modelagem e registre o gatilho "migração para BIM" com data.</li>
+  <li style="margin-bottom:6px;"><strong>O que pode estar por trás:</strong> a Otus verifica dentro do modelo que junta as disciplinas; sem modelo, não há onde verificar.</li>
+  <li style="margin-bottom:6px;"><strong>Evite:</strong> "A gente dá um jeito de modelar." "Dá para compatibilizar em 2D." "Vocês estão atrasados." "BIM é obrigatório" em tom de crítica.</li>
+</ul>
+<h4 class="mini">A07. "Me manda um material por e-mail."</h4>
+<p style="font-size:13px; margin-bottom:10px;"><em>Variações: "Peço que encaminhe a sua apresentação e metodologia para analisarmos." / "Vou encaminhar ao departamento de suprimentos."</em></p>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Pergunte primeiro:</strong> "Esse material vai para quem aí? Essa pessoa participa da conversa?"</p>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Mando sim. Para não te mandar algo genérico: é para o [empreendimento] ou para conhecer a Otus em geral? Te mando hoje e te ligo [dia] por 5 minutos para ver se fez sentido. Pode ser às [hora]?</div>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;"><strong>Se não avançar:</strong> envie um case só, da mesma praça ou padrão, contado para o cargo de quem pediu, com a ligação de 5 minutos já marcada. Sem data marcada, não envie. Peça 5 minutos, não 15.</li>
+  <li style="margin-bottom:6px;"><strong>O que pode estar por trás:</strong> é a forma mais educada de encerrar: quase sempre é cortina de fumaça.</li>
+  <li style="margin-bottom:6px;"><strong>Evite:</strong> "Fico à disposição" depois do envio. Mandar o deck inteiro ou uma proposta no lugar do material.</li>
+</ul>
+<h4 class="mini">A08. "Quanto custa? Me dá uma média antes da reunião."</h4>
+<p style="font-size:13px; margin-bottom:10px;"><em>Variações: "Me dá um cheiro de valores." / "Depende do investimento."</em></p>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Pergunte primeiro:</strong> "Vocês já têm uma verba prevista para isso, ou estão comparando com outras opções?"</p>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">O valor depende da etapa e do escopo do [empreendimento], e eu não quero te passar um número errado. É exatamente isso que a conversa de 45 minutos com o especialista define. Fica melhor [dia] de manhã ou [dia] à tarde?</div>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;"><strong>Se não avançar:</strong> a pré-venda não fala valores: responda rápido e proponha horário com o vendedor.</li>
+  <li style="margin-bottom:6px;"><strong>O que pode estar por trás:</strong> quer saber se cabe antes de gastar tempo, e isso é legítimo. Mas número sem escopo vira âncora contra o projetista local ou uma pessoa interna.</li>
+  <li style="margin-bottom:6px;"><strong>Evite:</strong> Valor ou faixa em reais. R$/m². "R$ X por ciclo." Estimativa por WhatsApp ou áudio. "Dá para fazer um desconto."</li>
+</ul>
+<h4 class="mini">A09. "Estou muito corrido, vamos marcar mais para frente." (Remarca de novo)</h4>
+<p style="font-size:13px; margin-bottom:10px;"><em>Variações: "Semana que vem a gente fala." / "Quando for oportuno marcamos."</em></p>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Pergunte primeiro:</strong> "O que mudou desde que a gente marcou?"</p>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Vejo que a agenda está difícil, e tudo bem. Isso é prioridade para este trimestre, ou é melhor a gente voltar quando o [empreendimento] chegar na etapa de contratar projeto? Me diz o mês e eu te procuro.</div>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;"><strong>Se não avançar:</strong> confirme na véspera com a pauta em uma linha. No-show: uma tentativa de remarcar no mesmo dia, com duas opções. Na segunda remarcação, pergunta binária e nutrição com data. Propor a data afirmando ("te chamo semana que vem, então?") e mudar o formato (presencial, na obra) podem destravar.</li>
+  <li style="margin-bottom:6px;"><strong>O que pode estar por trás:</strong> quem remarca três vezes quase sempre não tem projeto para agora: é um "ainda não" sem precisar dizer.</li>
+  <li style="margin-bottom:6px;"><strong>Evite:</strong> "Você esqueceu da nossa reunião?" Remarcar pela quinta vez.</li>
+</ul>
+<h4 class="mini">A11. "Não trabalho mais lá." Ou: "não sou eu que cuido disso"</h4>
+<p style="font-size:13px; margin-bottom:10px;"><em>Variações: "Aqui na obra ficamos mais com a parte de execução." / "Manda para o e-mail geral que eles veem."</em></p>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Pergunte primeiro:</strong> "Quem cuida hoje dos projetos aí, a coordenação de projetos ou a engenharia?"</p>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Obrigada por avisar, não quero incomodar a pessoa errada. Quem cuida hoje dos projetos aí? Se puder me passar o nome, eu falo direto com ela e digo que foi você que indicou.</div>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;"><strong>Se não avançar:</strong> antes do primeiro toque, confira no LinkedIn se a pessoa ainda está lá e se é de projetos. Mantenha duas pessoas por conta. Nunca encerre com um nome indicado na mão sem tentar.</li>
+  <li style="margin-bottom:6px;"><strong>O que pode estar por trás:</strong> contatos antigos mudam de empresa ou função. Quem é de obra ou compras só repassa.</li>
+  <li style="margin-bottom:6px;"><strong>Evite:</strong> "Mas você pode levar para eles?" para quem já disse que não tem papel.</li>
+</ul>
+<h4 class="mini">A12. "Sou incorporadora, isso é da construtora." Ou: "sou construtora, recebo o projeto pronto"</h4>
+<p style="font-size:13px; margin-bottom:10px;"><em>Variações: "Nem sempre somos nós quem contratamos a compatibilização."</em></p>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Pergunte primeiro:</strong> "É a sua empresa que contrata os projetos do empreendimento? Quem responde pela data de lançamento e pelo custo se a obra atrasar?"</p>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Incorporadora: "Faz sentido a construtora cuidar da obra. Mas o que a coordenação protege é da incorporadora: a data de lançamento e o produto que vocês vão vender."
 
-
-<h3 class="sub" id="obj-perfil-empresa">Perfil de Empresa</h3>
-<div class="obj-cat">
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Sou incorporadora e essa responsabilidade é da construtora</p>
-    <p class="obj-arg">A coordenação eficiente garante os marcos estratégicosprincipalmente data de lançamentoe garante a qualidade do produto imobiliário.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Sou construtora e já recebo o projeto definido</p>
-    <p class="obj-arg">A compatibilização eficiente previne gastos extras com desperdícios e com paralisação/atraso da obra.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Nossos projetos são pequenos para esse tipo de contratação</p>
-    <p class="obj-arg">Atendemos obras de 3.000 m². O valor investido na compatibilização se paga com a redução de gastos durante a obra por erros de projeto.</p>
-  </div>
-</div>
-
-<h3 class="sub" id="obj-decisorio">Processo Decisório</h3>
-<div class="obj-cat">
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Preciso apresentar para a diretoria / meu sócio</p>
-    <p class="obj-arg">Está claro pra você o escopo e os possíveis benefícios? O que você acha que eles querem ver, para que eu possa te enviar material específico? Eles participam de toda a avaliação ou apenas da decisão final?</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Não consegui vender a ideia para a diretoria / sócio</p>
-    <p class="obj-arg">Entender a objeção deles para direcionar para outra linha deste mapa. Buscar contato direto com o diretor.</p>
-  </div>
-</div>
-
-<h3 class="sub" id="obj-interno">Processo Interno</h3>
-<div class="obj-cat">
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Não temos problemas nessa parte de gestão de projetos</p>
-    <p class="obj-arg">Investigar: A obra inicia no prazo? Não volta problemas de obra para projetos? O custo sempre bate com orçamento? O lançamento nunca atrasou? A aprovação é feita na data esperada? Explicar que na Otus esses pontos não são normais para nossos clientes.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Temos problemas na obra, mas é normal</p>
-    <p class="obj-arg">Na verdade não é para ser normal. Os gastos para resolver são previstos? O que poderiam investir com esse valor? Clientes Otus não passam por isso porque buscamos antecipar todas as discussões para etapas iniciais do projeto.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Nossos processos/equipe ainda não são maduros o suficiente</p>
-    <p class="obj-arg">Trabalhamos lado a lado com a equipe, amadurecendo processos e estruturando documentos. A parte que exige mais maturidade ficaria com a Otuseles focarão na tomada de decisão estratégica.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Isso que vocês fazem é minha função</p>
-    <p class="obj-arg">A maioria dos nossos clientes tem equipe interna também. A parte operacional ficaria com a Otusvocê focará na tomada de decisão estratégica, entregando dados para potencializar seu resultado perante outras áreas.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Não temos abertura para contratar software</p>
-    <p class="obj-arg">Não é necessário contratar softwares - apenas versões gratuitas de visualização. Alguns softwares de comunicação e gerenciamento seriam importantes, mas pode avançar de acordo com a maturidade (Construflow, Autodoc etc). Revit, Navisworks, Solibri não são necessários.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">O tempo de desenvolvimento do projeto é muito curto para isso</p>
-    <p class="obj-arg">Entender se a obra atrasa por erros de projeto e puxar esse tempo extra para a etapa de projetos, gerando mais economia. Podemos montar um cronograma focado em liberar informações antecipadas para a obra.</p>
-  </div>
-</div>
-
-<h3 class="sub" id="obj-projetistas">Projetistas</h3>
-<div class="obj-cat">
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Os nossos projetistas não trabalham em BIM</p>
-    <p class="obj-arg">Se for arquitetônico, podemos oferecer modelagem. Se for instalações com margem para troca, a Otus ajuda a contratar com premissas claras e parceiros indicados.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Não queremos trocar de projetistas por confiança técnica</p>
-    <p class="obj-arg">Se o projetista conseguir atender em BIM, teremos prazer em ajudar. Se não, descartar.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Tenho receio dos projetistas não aderirem ao novo processo</p>
-    <p class="obj-arg">Temos exemplos de projetistas que nunca passaram por coordenação e prestamos todo o auxílio necessário. Na contratação, premissas são bem definidas e dispostas nos contratos dos projetistas.</p>
-  </div>
-</div>
-
-<h3 class="sub" id="obj-timing-projeto">Timing de Projeto</h3>
-<div class="obj-cat">
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Não tenho projeto agora / Todas as equipes já estão contratadas / Projetos em fases avançadas</p>
-    <p class="obj-arg">Entender o que tem em andamento, se já está contratado e em quais etapas. Questionar sobre próximos empreendimentos e deixar o lead ciente dos nossos diferenciais.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Vamos aguardar um próximo empreendimento / modificar o produto / aprovar na prefeitura</p>
-    <p class="obj-arg">Já passamos por situações parecidaso que a maioria opta é entrar com a gerenciadora para fazer o planejamento e pausar se necessário. Ter esse planejamento traz economia nas contratações de projetistas.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Vamos olhar apenas em fases mais avançadas</p>
-    <p class="obj-arg">O grande lance do BIM é tomar melhores decisões de forma antecipadatornando possíveis mudanças mais baratas. Deixar a compatibilização para depois pode causar retrabalhos.</p>
-  </div>
-</div>
-
-<h3 class="sub" id="obj-timing-pessoal">Timing Pessoal</h3>
-<div class="obj-cat">
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Estou sem tempo, vou enviar o Analista / marcar mais pra frente</p>
-    <p class="obj-arg">Nessa reunião serão comentados assuntos mais estratégicos. A reunião é curtauma hora para esclarecer todos os pontos do escopo e, se fizer sentido, adiantar o desenvolvimento da proposta.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Não quero fazer reunião de proposta, me envia por email</p>
-    <p class="obj-arg">Sendo transparente: 90% das vezes que fazemos isso, não conseguimos nem contato depois. Se for avaliar só preço, talvez não valha a pena enviar. Se quiser entender escopo e qualidade, vamos marcar 30 minutos.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Não consegui avaliar a proposta / apresentar para a diretoria (3x)</p>
-    <p class="obj-arg">Entender o novo prazo e reforçar a importância da decisão para não atrasar marcos estratégicos. Se acontecer pela terceira vez, perguntar se o cronograma de projetos é prioridade. Avaliar bypass e pedir contato do decisor.</p>
-  </div>
-</div>
-
-<h3 class="sub" id="obj-cad-bim">Transição CAD → BIM</h3>
-<div class="obj-cat">
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Ainda não trabalhamos em BIM</p>
-    <p class="obj-arg">Entender o motivo (preço, complexidade, parcerias) e direcionar para outros problemas (atraso de obra, retrabalhos). Se houver abertura, a Otus atende muitas empresas que não trabalhavam em BIM - não é necessária nenhuma implementação interna.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Diretoria não pretende trabalhar em BIM por preço</p>
-    <p class="obj-arg">O objetivo de todo investimento é retorno maior. Fazer a conta: quanto fica mais caro em BIM? Quanto precisaria economizar na obra para esse valor se pagar?</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Já tentamos BIM através de consultoria, não funcionou</p>
-    <p class="obj-arg">A Otus já fez consultoria e entende que não é a maneira mais eficiente. Consultoria tem rampeamento longo, rotatividade, investimento em softwares. No gerenciamento, o custo fica dentro do projeto.</p>
-  </div>
-</div>
-
-<h3 class="sub" id="obj-valores">Valores</h3>
-<div class="obj-cat">
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Me dá uma média de valores antes de irmos para a reunião</p>
-    <p class="obj-arg">O valor varia muito de acordo com a complexidade e o escopo idealpor isso é importante aprofundar a conversa na reunião. <strong>R$ 5–15/m² de coordenação</strong> ou <strong>R$ 15–30 mil por ciclo de compatibilização</strong>.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Vou contratar o concorrente mesmo sendo melhores, por preço / Valor acima do orçamento</p>
-    <p class="obj-arg">Se fosse o mesmo valor, quem contrataria? Quem procura só valor não fecha com a Otusfechamos com quem busca qualidade técnica. Se concorrente está muito mais barato, está investindo menos no seu projeto. Podemos reduzir escopo ou oferecer serviço integral com qualidade máxima.</p>
-  </div>
-</div>
-
-<h3 class="sub" id="obj-qualidade">Qualidade Otus</h3>
-<div class="obj-cat">
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">O volume de vocês é muito alto, preciso de exclusividade</p>
-    <p class="obj-arg">O que permite alto volume: metodologia padronizada, equipe de dados e qualidade, 50 pessoas no time técnico em equipes. Se precisar de exclusividade, montamos escopo especial.</p>
-  </div>
-  <div class="obj-item" style="border-radius:6px; border: 1px solid var(--borda); margin-bottom:8px; padding:10px 14px;">
-    <p class="obj-objecao">Preciso entender melhor a qualificação técnica da equipe</p>
-    <p class="obj-arg">Método Otus garantido independente da equipe, profissionais com experiência em diferentes disciplinas e em obra (maioria engenheiros), foco na solução e não no BIM, equipe de qualidade para garantir técnica, equipe de dados para otimizar processos.</p>
-  </div>
-</div>
-
-<h3 style="color:#1C1C1B; margin-top:32px;">Objeções na Ligação - Como Responder</h3>
-<p style="font-size:13px; margin-bottom:14px;">Estas objeções surgem <em>durante o contato inicial</em>, antes da reunião. São objeções de <strong>acesso e timing</strong>, não de produto.</p>
-<div style="display:flex; flex-direction:column; gap:12px; margin-bottom:20px;">
-  <div style="background:var(--cinza); padding:13px 18px; border-radius:8px; border-left:4px solid var(--amarelo);">
-    <strong>"Me envia por e-mail"</strong>
-    <p style="font-size:12px; margin:6px 0; font-style:italic; color:#555;">"Geralmente quando pedem isso é porque não estão interessados ou estão ocupados. Esse é o seu caso?"ou"O que você quer que eu mande? Podemos conversar 30 segundos para ver se é relevante antes de encher sua caixa."</p>
-  </div>
-  <div style="background:var(--cinza); padding:13px 18px; border-radius:8px; border-left:4px solid var(--amarelo);">
-    <strong>⏰ "Estou ocupado agora"</strong>
-    <p style="font-size:12px; margin:6px 0; font-style:italic; color:#555;">"[Nome], tem algum horário melhor? Estou ligando porque [motivo]."</p>
-    <p style="font-size:12px;">Se sugerir horário → <strong>agendar imediatamente no Pipedrive.</strong></p>
-  </div>
-  <div style="background:var(--cinza); padding:13px 18px; border-radius:8px; border-left:4px solid var(--amarelo);">
-    <strong>"Quanto custa?"</strong>
-    <p style="font-size:12px; margin:6px 0; font-style:italic; color:#555;">"A solução parte de uma faixa de valores - para saber ao certo preciso entender sua necessidade. Posso te fazer 3 perguntas?"ou, se precisar revelar: passe uma faixa e pergunte "Você tem alguma inviabilidade de valor?" (faz o lead revelar o teto de investimento).</p>
-  </div>
-</div>
-<div style="background:var(--preto); color:white; padding:14px 18px; border-radius:10px; border-left:5px solid var(--amarelo);">
-  <strong style="color:var(--amarelo); display:block; margin-bottom:8px;">Referência de Preço - Otus</strong>
-  <table style="width:100%; border-collapse:collapse; font-size:12px; color:white;">
-    <tr><td style="padding:6px 10px; border-bottom:1px solid #333; background:transparent; color:white;">Relatório de Compatibilização (20–30 m²)</td><td style="padding:6px 10px; border-bottom:1px solid #333; background:transparent; color:var(--amarelo); font-weight:700;">~R$ 25.000padrão maior: R$ 25–30k</td></tr>
-    <tr><td style="padding:6px 10px; border-bottom:1px solid #333; background:transparent; color:white;">Gerenciamento - Alto Luxo (SP)</td><td style="padding:6px 10px; border-bottom:1px solid #333; background:transparent; color:var(--amarelo); font-weight:700;">~R$ 16/m²</td></tr>
-    <tr><td style="padding:6px 10px; background:transparent; color:white;">Projeto Econômico de Repetição (múlt. torres)</td><td style="padding:6px 10px; background:transparent; color:var(--amarelo); font-weight:700;">~R$ 6/m²</td></tr>
-  </table>
-  <p style="font-size:11px; color:#aaa; margin-top:8px;">Sempre validar internamente antes de passar. Cada cliente tem variáveisciclo de compatibilização, escopo, padrão de obra.</p>
-</div>
-
+Construtora contratada: "Então vocês recebem o problema pronto. Quais incorporadoras vocês atendem? Se alguma precisar, a gente gostaria de conversar."</div>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;"><strong>Se não avançar:</strong> construtora que não contrata projeto vira canal de indicação. Construtora-incorporadora é difícil de conquistar e fiel depois: vale persistir.</li>
+  <li style="margin-bottom:6px;"><strong>O que pode estar por trás:</strong> não vê a coordenação como algo que protege o negócio dela, ou de fato não é quem contrata.</li>
+  <li style="margin-bottom:6px;"><strong>Evite:</strong> Insistir com quem de fato não contrata projeto.</li>
+</ul>
+<h4 class="mini">A13. "Nossos projetos são pequenos." Ou: "vocês fazem curso, casa, obra pequena?"</h4>
+<p style="font-size:13px; margin-bottom:10px;"><em>Variações: "São obras pequenas, por enquanto." / "Vocês prestam assessoria de implementação?"</em></p>
+<p style="font-size:13px; margin-bottom:10px;"><strong>Pergunte primeiro:</strong> "Qual a área do próximo empreendimento, e é a sua empresa que contrata o projeto?"</p>
+<div class="msg-box" style="position:relative; background:var(--cinza); border:1px solid var(--borda); border-radius:10px; padding:38px 18px 16px 18px; font-size:13px; line-height:1.7; margin-bottom:18px; white-space:pre-wrap;">Obrigada pelo contato. Hoje a Otus atende incorporadoras na compatibilização e coordenação de projetos de prédios, em geral a partir de 10 mil m². Pelo que você me contou, o [pedido] não é o que a gente faz, e eu prefiro te dizer isso agora. Posso te indicar [parceiro de modelagem, de planejamento ou o time de educação]?</div>
+<ul style="font-size:13px; line-height:1.7; padding-left:20px; margin-bottom:14px;">
+  <li style="margin-bottom:6px;"><strong>Se não avançar:</strong> abaixo de 5 mil m², não leve para descoberta. Entre 5 e 10 mil m², decide o gerente. Registre o motivo de perda certo; curso vai para o funil de educação. Recuse sempre com resposta clara.</li>
+  <li style="margin-bottom:6px;"><strong>O que pode estar por trás:</strong> lead fora do perfil não vira proposta, ou vira um ticket que não cobre o custo.</li>
+  <li style="margin-bottom:6px;"><strong>Evite:</strong> "Dá para fazer uma versão menor" sem o gerente aprovar. "A gente faz modelagem também."</li>
+</ul>
+<h3 class="sub" id="obj-provas">Banco de Provas: o que Pode Ir ao Cliente</h3>
+<p style="font-size:13px; margin-bottom:10px;">Todo número citado ao lead vem daqui. Use a prova certa para o cargo e não arredonde.</p>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">Prova</th><th style="padding:9px 12px; text-align:left;">Para quem ou quando usar</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Mais de 250 projetos coordenados, para mais de 120 incorporadoras; em 140 deles, mais de 21 mil soluções documentadas</td><td style="padding:8px 12px; vertical-align:top;">Credibilidade: "o problema do próximo projeto de vocês provavelmente já foi resolvido em outro"</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Metade do valor que encontramos aparece no estudo preliminar e no anteprojeto (52%)</td><td style="padding:8px 12px; vertical-align:top;">Para quem quer esperar: entrar cedo faz diferença</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Residencial de 32 mil m² em SC: a contenção de 50 cm virou cortina de 20 cm e ainda recuperou vagas. R$ 262 mil estimados, decididos no projeto</td><td style="padding:8px 12px; vertical-align:top;">Custo de obra, para diretor ou sócio</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Alto padrão em SC: reposicionar vigas no subsolo liberou 7 vagas para vender. R$ 1,27 milhão de VGV pelo preço de venda do cliente</td><td style="padding:8px 12px; vertical-align:top;">Produto e vendas, para incorporador ou comercial (é VGV, não economia de obra)</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Torre de 33 pavimentos: uma viga cortava o shaft das prumadas. Corrigida no projeto, custou uma revisão; na obra, a estimativa era R$ 129 mil</td><td style="padding:8px 12px; vertical-align:top;">Risco e prazo, para engenharia e obra</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Residencial de 180 mil m² em SC: laje nervurada dupla de 4.040 m² suprimida no estudo preliminar. R$ 1,62 milhão estimados</td><td style="padding:8px 12px; vertical-align:top;">Para o diretor que decide por custo e para quem diz que é cedo demais</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Residencial de 93 mil m² em SC: viga deixava 2,28 m na rota de fuga (mínimo 2,30 m). No estudo preliminar custou uma revisão; depois da concretagem, a estimativa era R$ 292 mil</td><td style="padding:8px 12px; vertical-align:top;">Gancho para a cadência: "uma única viga corrigida no estudo preliminar valeu quase R$ 300 mil"</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Residencial em SC: a coordenação absorveu 105 dias de desvio dos projetistas sem mover o lançamento</td><td style="padding:8px 12px; vertical-align:top;">Prazo e marco de lançamento</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Obra em SC: 100 de 200 furos da planta de furações estavam errados e foram corrigidos antes da concretagem</td><td style="padding:8px 12px; vertical-align:top;">Quem já sente a dor na obra, obra em andamento, follow-up com fato novo</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">71% do que resolvemos cruza duas ou mais disciplinas. Num uso misto em SC, 668 chuveiros fora do padrão pedido pelo cliente foram corrigidos antes da compra: R$ 382 mil estimados</td><td style="padding:8px 12px; vertical-align:top;">Contra o arquiteto ou fornecedor que compatibiliza o próprio projeto</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Vigas sobre rampa, sob porta de elevador e travando porta de carro, corrigidas no modelo: R$ 80 a 97 mil por item (PR e SC)</td><td style="padding:8px 12px; vertical-align:top;">O que só a coordenação pega: "quem só compatibiliza aponta; quem coordena cobra o projetista até corrigir"</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Torre de 55 mil m² em SP, primeiro projeto do cliente em BIM: o lançamento saiu em 9 meses</td><td style="padding:8px 12px; vertical-align:top;">Confiança e prazo</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Torre em SP, já no executivo: dois pilares desfizeram um balanço e eliminaram 71,8 t de vigas metálicas. R$ 1,97 milhão estimados (valor bruto)</td><td style="padding:8px 12px; vertical-align:top;">Obra ou projeto já avançado</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Residencial em SP: 240 pontos de chuveiro elétrico num prédio com aquecimento a gás, corrigidos no projeto. R$ 126 mil estimados</td><td style="padding:8px 12px; vertical-align:top;">Premissas e norma: o que o arquiteto não cobra dos outros escritórios</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Resolver um problema na obra custa de 10 a 50 vezes mais do que decidir no projeto. Checklist de mais de 1.000 itens</td><td style="padding:8px 12px; vertical-align:top;">Argumento geral de valor e de método</td></tr>
+  </tbody>
+</table>
+<div class="atencao">Valores estimados se dizem "estimados". Faixa de preço, percentual sobre o custo da obra e diagnóstico do empreendimento são ofertas do vendedor, nunca da pré-venda. Cliente de referência só da mesma praça, conferido na aba Clientes.</div>
 
 <!-- ===================== 9. AGENDAMENTO ===================== -->
 <h2 class="section-title" id="agendamento">Processo de Agendamento de Reunião de Descoberta</h2>
@@ -1561,7 +1989,7 @@ Esse tipo de interferência chegou a aparecer em algum empreendimento da [Empres
   <div class="sla-body">
     <h4>Agendamento na Agenda</h4>
     <ul>
-      <li>Criar evento de <strong>1 hora</strong> no calendário</li>
+      <li>Criar evento de <strong>45 minutos</strong> no calendário (reunião de descoberta)</li>
       <li>Garantir <strong>30 minutos de intervalo</strong> com outras reuniões</li>
       <li>Convidar: <strong>Vendedor + Lead(s)</strong> (buscar decisores) + <strong>Diretor de Vendas</strong> se projeto &gt;25.000 m² e alto padrão, ou se participar gerente ou cargo superior da incorporadora</li>
     </ul>
@@ -1579,6 +2007,7 @@ Esse tipo de interferência chegou a aparecer em algum empreendimento da [Empres
     <ul>
       <li>Cole a transcrição da ligação / conversa do WhatsApp / notas no <strong>agente de IA (Claude ou Gemini)</strong> que montará a Ficha de Passagem</li>
       <li>Cole a ficha como <strong>anotação fixa no Pipedrive</strong></li>
+      <li>Inclua o repasse curto: hipótese da conta, BIM, coordenação interna ou externa, ponto de melhoria citado, objeção levantada e gancho prometido</li>
     </ul>
   </div>
 </div>
@@ -1600,66 +2029,43 @@ Esse tipo de interferência chegou a aparecer em algum empreendimento da [Empres
 
 <!-- ===================== 10. CANAL DE ORIGEM ===================== -->
 <h2 class="section-title" id="perda">Motivos de Perda - Pipedrive</h2>
-
-<div class="card card-amarelo">
-  <strong>Antes de registrar o Lost, reflita:</strong>
-  <ul style="margin-top:8px;">
-    <li>Já fiz <em>todas</em> as perguntas possíveis para entender a <strong>real objeção</strong>?</li>
-    <li>Por trás desse "não", pode haver outro motivo não verbalizado?</li>
-    <li>O motivo de perda deve ser a <strong>real objeção</strong>, não a primeira que apareceu.</li>
-    <li>Grande parte das perdas pode ser revertida - mas precisa de plano de ação.</li>
-  </ul>
+<div class="atencao"><strong>Antes de registrar o Lost, reflita:</strong> já fiz todas as perguntas possíveis para entender a real objeção, ou aceitei a primeira que o lead trouxe? Por trás desse "não", pode haver outro motivo não dito? O motivo de perda deve ser sempre a objeção real. O Lost não é só para a empresa: ele ajuda você a ver onde poderia ter feito diferente, ajuda o coaching e o marketing.</div>
+<p style="font-size:13px; margin-bottom:10px;">O motivo define o destino da conta (veja <a href="#regras-devolucao">Devolução ao Pool, Nutrição e Quarentena</a>).</p>
+<table style="width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px;">
+  <thead>
+    <tr style="background:var(--amarelo); color:var(--preto);"><th style="padding:9px 12px; text-align:left;">Motivo</th><th style="padding:9px 12px; text-align:left;">Quando usar</th><th style="padding:9px 12px; text-align:left;">Destino e reabertura</th></tr>
+  </thead>
+  <tbody>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Tentativas de contato esgotadas</td><td style="padding:8px 12px; vertical-align:top;">Só em Prospecção: o lead não respondeu nenhuma tentativa depois da cadência completa</td><td style="padding:8px 12px; vertical-align:top;">Quarentena de 90 dias com nutrição pelo marketing (você não agenda atividade). Depois, pool. Ao reabrir, novo negócio, canal Outbound</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Contato inexistente</td><td style="padding:8px 12px; vertical-align:top;">Inbound com WhatsApp inexistente, número que não chama ou sem telefone</td><td style="padding:8px 12px; vertical-align:top;">Quarentena de 90 dias</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Parou de responder durante o contato</td><td style="padding:8px 12px; vertical-align:top;">O lead já tinha respondido ou estava em contato (qualquer etapa) e não responde mais depois de 5 tentativas. Em Conexão, Lost com 27 dias ou mais sem retorno</td><td style="padding:8px 12px; vertical-align:top;">Quarentena de 90 dias. Se for em vendas, a conta volta para a pré-venda. Ao reabrir, novo negócio, canal Outbound</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Lead duplicado</td><td style="padding:8px 12px; vertical-align:top;">Inbound de quem já é cliente, já tem negócio aberto ou teve negócio recente com o mesmo decisor. Não descartar se o lead é decisor e o negócio perdido não teve contato com ele</td><td style="padding:8px 12px; vertical-align:top;">Encerra só o negócio duplicado</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Seguirá com o concorrente: qualidade</td><td style="padding:8px 12px; vertical-align:top;">Acredita que o serviço do concorrente será melhor, ou segue com o concorrente atual satisfeito</td><td style="padding:8px 12px; vertical-align:top;">Quarentena de 180 dias; o dono anterior mantém contato leve</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Seguirá com o concorrente: escopo</td><td style="padding:8px 12px; vertical-align:top;">Preferiu o escopo do concorrente (reunião presencial, orçamento e planejamento, gerenciamento de obras)</td><td style="padding:8px 12px; vertical-align:top;">Quarentena de 180 dias</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Seguirá com o concorrente: preço</td><td style="padding:8px 12px; vertical-align:top;">Escolheu exclusivamente pelo preço menor</td><td style="padding:8px 12px; vertical-align:top;">Quarentena de 180 dias</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Não acredita no ROI</td><td style="padding:8px 12px; vertical-align:top;">Não vê valor em terceirizar, acha que o jeito atual está bom, acha que compatibilização é do arquiteto ou quer escopo fora do portfólio. Escritório de arquitetura que compatibiliza não é concorrente: use este motivo</td><td style="padding:8px 12px; vertical-align:top;">Quarentena de 180 dias</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Quer fazer internamente</td><td style="padding:8px 12px; vertical-align:top;">Vai formar equipe interna de coordenação e compatibilização. Só vale se trabalha em BIM; senão, Não atuará em BIM</td><td style="padding:8px 12px; vertical-align:top;">Quarentena de 180 dias</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Projeto cancelado</td><td style="padding:8px 12px; vertical-align:top;">O projeto não será realizado (viabilidade, entraves legais ou ambientais)</td><td style="padding:8px 12px; vertical-align:top;">Quarentena de 180 dias</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Recusado/despriorizado pela Otus</td><td style="padding:8px 12px; vertical-align:top;">A Otus não tem capacidade interna para seguir</td><td style="padding:8px 12px; vertical-align:top;">Quarentena de 180 dias</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Timing: projeto paralisado</td><td style="padding:8px 12px; vertical-align:top;">Projeto em stand-by por opção do incorporador, com outras urgências</td><td style="padding:8px 12px; vertical-align:top;">Nutrição com você, atividade na data de retomada. Reabrir: clicar em Reabrir no mesmo negócio</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Timing: quer aprovar o projeto</td><td style="padding:8px 12px; vertical-align:top;">Quer aprovar na prefeitura antes de avançar. Obrigatório ter próxima atividade</td><td style="padding:8px 12px; vertical-align:top;">Nutrição com você. Reabrir no mesmo negócio</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Timing: ainda definindo produto</td><td style="padding:8px 12px; vertical-align:top;">Ainda modificando o produto imobiliário. Obrigatório ter próxima atividade</td><td style="padding:8px 12px; vertical-align:top;">Nutrição com você. Reabrir no mesmo negócio</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Timing: sem projetos no momento</td><td style="padding:8px 12px; vertical-align:top;">Todos os projetos já têm coordenação contratada ou não há projeto novo. Obrigatório ter próxima atividade</td><td style="padding:8px 12px; vertical-align:top;">Nutrição com você, atividade na data do próximo projeto</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Timing: projeto muito avançado</td><td style="padding:8px 12px; vertical-align:top;">Interesse, mas a obra já está em andamento a partir da fundação</td><td style="padding:8px 12px; vertical-align:top;">Nutrição com você, atividade na data do próximo projeto</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Fora do ICP: tipo de obras</td><td style="padding:8px 12px; vertical-align:top;">Casas, obras industriais, loteamento, galpão logístico</td><td style="padding:8px 12px; vertical-align:top;">Não volta ao pool. Se fizerem outro tipo de projeto dentro do ICP, mapear</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Fora do ICP: tipo de empresa</td><td style="padding:8px 12px; vertical-align:top;">Escritórios de projeto, consultorias, autônomos, empresas que não contratam projetos</td><td style="padding:8px 12px; vertical-align:top;">Não volta ao pool</td></tr>
+    <tr style="background:var(--cinza);"><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Fora do ICP: porte de obras</td><td style="padding:8px 12px; vertical-align:top;">Obras menores que 5.000 m²</td><td style="padding:8px 12px; vertical-align:top;">Não volta ao pool; reabre só com aval do coordenador se o cenário mudar</td></tr>
+    <tr><td style="padding:8px 12px; vertical-align:top; font-weight:600;">Fora do ICP: Não atuará em BIM</td><td style="padding:8px 12px; vertical-align:top;">A empresa não atua e não pretende atuar com projetos em BIM</td><td style="padding:8px 12px; vertical-align:top;">Não volta ao pool; reabre só com aval do coordenador se o cenário mudar</td></tr>
+  </tbody>
+</table>
+<div class="obs">Se mais de um motivo de concorrente se aplica, a prioridade é Qualidade, depois Escopo, depois Preço. Quem pediu para não ser contatado recebe a etiqueta Blacklist e nunca é reprospectado.</div>
+<h4 class="mini">Como dar Lost</h4>
+<div class="steps">
+  <div class="step"><div class="step-num">1</div><div class="step-body">Registre uma nota na organização: quem foi abordado, o que foi tentado e por que a conta está saindo.</div></div>
+  <div class="step"><div class="step-num">2</div><div class="step-body">Marque o negócio como perdido com o motivo correto da lista fixa do Pipedrive.</div></div>
+  <div class="step"><div class="step-num">3</div><div class="step-body">Limpe as atividades futuras. Na nutrição, fica só a próxima atividade, na data de retomada.</div></div>
+  <div class="step"><div class="step-num">4</div><div class="step-body">Transfira a organização para o coordenador. Na nutrição, a organização continua com você.</div></div>
 </div>
-
-<div class="perda-item"><div class="perda-header">Recusado/Despriorizado pela Otus</div><div class="perda-body"><p>A Otus descarta o projeto por não ter disponibilidade interna para seguir (capacidade de equipe ou agenda).</p><div class="reabertura"><strong>Ação de Reabertura:</strong> Mapear o próximo projeto e criar atividade de reabertura para <strong>3 meses</strong>. Ao reabrir: criar <strong>novo negócio</strong> (canal: mesmo do anterior).</div></div></div>
-
-<div class="perda-item"><div class="perda-header">Contato Inexistente</div><div class="perda-body"><p>Leads inbound com WhatsApp inexistente, número que não chama ou sem telefone.</p><div class="reabertura"><strong>Ação de Reabertura:</strong> Nenhuma.</div></div></div>
-
-<div class="perda-item"><div class="perda-header">Tentativas de Contato Esgotadas</div><div class="perda-body"><p>Lead não retornou após fluxo de cadência completo; ou estava em contato e sumiu após 5 tentativas.</p><div class="reabertura"><strong>Ação de Reabertura:</strong> Criar atividade de prospecção para <strong>4 meses</strong>. Se em Vendas: voltar para pré-vendas. Ao reabrir: criar <strong>novo negócio</strong> (canal: Outbound).</div></div></div>
-
-<div class="perda-item"><div class="perda-header">Lead Duplicado</div><div class="perda-body"><p>Lead inbound já é cliente; já tem negócio em aberto; ou negócio recentemente fechado com mesmo decisor.</p><div class="obs"><strong>NÃO descartar</strong> se o lead for decisor e o negócio perdido não teve contato com esse decisor.</div><div class="reabertura"><strong>Ação de Reabertura:</strong> Se cliente: nenhuma. Se lead com contato recente: seguir ação do motivo anterior.</div></div></div>
-
-<div class="perda-item"><div class="perda-header">Falha na Geração de Valor - Concorrente: PREÇO</div><div class="perda-body"><p>Optou pelo concorrente exclusivamente pelo preço menor. Admite que gostaria de fechar com a Otus, mas o orçamento não permite.</p><div class="reabertura"><strong>Ação de Reabertura:</strong> Lead volta para pré-vendas. Agendar reabertura em <strong>6 meses</strong>. Novo negócio (Outbound).</div></div></div>
-
-<div class="perda-item"><div class="perda-header">Falha na Geração de Valor - Concorrente: ESCOPO</div><div class="perda-body"><p>Optou pelo concorrente por preferência de escopo (reunião presencial, orçamento e planejamento, gerenciamento de obras, consultoria BIM etc).</p><div class="reabertura"><strong>Ação de Reabertura:</strong> Lead volta para pré-vendas. Agendar em <strong>6 meses</strong>. Novo negócio (Outbound).</div></div></div>
-
-<div class="perda-item"><div class="perda-header">Falha na Geração de Valor - Concorrente: QUALIDADE</div><div class="perda-body"><p>Acredita que o serviço do concorrente será melhor; achou a equipe do concorrente mais experiente; projetista nos detratou; satisfeito com o atual.</p><div class="obs">Prioridade: <strong>Qualidade &gt; Escopo &gt; Preço</strong>. Escritório que compatibiliza internamente NÃO É concorrente - usar "não acredita no ROI".</div><div class="reabertura"><strong>Ação de Reabertura:</strong> Lead volta para pré-vendas. Agendar em <strong>6 meses</strong>. Novo negócio (Outbound).</div></div></div>
-
-<div class="perda-item"><div class="perda-header">Falha na Geração de Valor - NÃO ACREDITA NO ROI</div><div class="perda-body"><p>Não acredita no BIM ou não trabalha em BIM; acha que o jeito atual está bom; acredita que compatibilização é função do arquiteto; escopo fora do portfólio.</p><div class="reabertura"><strong>Ação de Reabertura:</strong> Lead volta para pré-vendas. Agendar em <strong>6 meses</strong>. Novo negócio (Outbound).</div></div></div>
-
-<div class="perda-item"><div class="perda-header">Falha na Geração de Valor - QUER FAZER INTERNAMENTE</div><div class="perda-body"><p>Lead quer formar equipe interna de coordenação/compatibilização. <strong>Só usar se já trabalha em BIM.</strong> Se não, usar "não acredita no ROI".</p><div class="reabertura"><strong>Ação de Reabertura:</strong> Lead volta para pré-vendas. Agendar em <strong>6 meses</strong>. Novo negócio (Outbound).</div></div></div>
-
-<div class="perda-item"><div class="perda-header">Fora do ICP: Tipo de Obras</div><div class="perda-body"><p>Casas, obras industriais, loteamentos, galpões logísticos.</p><div class="reabertura"><strong>Ação de Reabertura:</strong> Se fizerem outro tipo de projeto dentro do ICP: mapear e seguir reabertura de "Timing - sem projetos". Se não fizerem: nenhuma ação.</div></div></div>
-
-<div class="perda-item"><div class="perda-header">Fora do ICP: Porte de Obras</div><div class="perda-body"><p>Obras menores que 5.000 m².</p><div class="reabertura"><strong>Ação de Reabertura:</strong> Reabre conforme mudança de cenário. Agendar atividade de acompanhamento a cada <strong>6 meses</strong> até haver mudança.</div></div></div>
-
-<div class="perda-item"><div class="perda-header">Fora do ICP: Não Atuará em BIM</div><div class="perda-body"><p>Lead ou empresa não atua e não pretende atuar com projetos em BIM. A Otus atua exclusivamente com projetos em BIM.</p><div class="reabertura"><strong>Ação de Reabertura:</strong> Reabre conforme mudança de cenário. Agendar atividade de acompanhamento a cada <strong>6 meses</strong> até haver mudança.</div></div></div>
-
-<div class="perda-item"><div class="perda-header">Fora do ICP: Tipo de Empresa</div><div class="perda-body"><p>Escritórios de projetos, consultorias, incorporadoras/construtoras que não contratam projetos, autônomos.</p><div class="reabertura"><strong>Ação de Reabertura:</strong> Nenhuma.</div></div></div>
-
-<div class="perda-item"><div class="perda-header">Projeto Cancelado</div><div class="perda-body"><p>Projeto com orçamento em andamento não será realizado (viabilidade, entraves legais/ambientais etc.).</p><div class="reabertura"><strong>Ação de Reabertura:</strong> Lead volta para pré-vendas. Mapear data de novos projetos; se sem previsão: 6 meses. Criar novo negócio (mesmo canal do anterior).</div></div></div>
-
-<div class="perda-item"><div class="perda-header">Timing - Projeto Paralisado/Despriorizado</div><div class="perda-body"><p>Lead com outras urgências; projeto em stand by. Se paralisou para modificar produto → "ainda definindo produto". Se paralisou para aprovar → "quer aprovar o projeto".</p><div class="reabertura"><strong>Ação de Reabertura:</strong> Mapear data de retomada. <strong>Não criar novo negócio - clicar em "Reabrir" no Pipedrive.</strong></div></div></div>
-
-<div class="perda-item"><div class="perda-header">Timing - Obra Muito Avançada</div><div class="perda-body"><p>Obra já está em andamento a partir da fundação.</p><div class="reabertura"><strong>Ação de Reabertura:</strong> Lead volta para pré-vendas. Mapear data de novos projetos; se sem previsão: 6 meses. Criar novo negócio (mesmo canal).</div></div></div>
-
-<div class="perda-item"><div class="perda-header">Timing - Quer Aprovar o Projeto</div><div class="perda-body"><p>Lead quer aprovar na prefeitura antes de avançar. <strong>Obrigatório ter próxima atividade agendada.</strong></p><div class="reabertura"><strong>Ação de Reabertura:</strong> Mapear data de retomada. <strong>Não criar novo negócio - clicar em "Reabrir".</strong></div></div></div>
-
-<div class="perda-item"><div class="perda-header">Timing - Ainda Definindo Produto</div><div class="perda-body"><p>Lead modificando o produto imobiliário. <strong>Obrigatório ter próxima atividade agendada.</strong></p><div class="reabertura"><strong>Ação de Reabertura:</strong> Mapear data de retomada. <strong>Não criar novo negócio - clicar em "Reabrir".</strong></div></div></div>
-
-<div class="perda-item"><div class="perda-header">Timing - Sem Projetos no Momento</div><div class="perda-body"><p>Todos os projetos em andamento já têm coordenação contratada; sem novos projetos sendo desenvolvidos. <strong>Obrigatório ter próxima atividade agendada.</strong></p><div class="reabertura"><strong>Ação de Reabertura:</strong> Lead volta para pré-vendas. Mapear data de novos projetos e agendar reabertura. Se sem previsão: <strong>6 meses</strong>. Ao reabrir: criar <strong>novo negócio</strong> (canal: mesmo do anterior).</div></div></div>
-
-<div class="perda-item"><div class="perda-header">Conectado - Sem Retorno após Contato</div><div class="perda-body">
-<p>Lead com quem houve conexão real (conversa iniciada, interesse demonstrado), mas que parou de responder sem justificativa clara.</p>
-<div class="obs" style="margin:10px 0;">
-  <strong>Regra de bolso (alinhada no Pipe Review):</strong>
-  <ul style="margin-top:6px; padding-left:18px; font-size:13px;">
-    <li><strong>Até 3 semanas conectado sem resposta</strong> com contexto justificado (ex: lead disse que estaria em férias, em auditoria ou em período fechado) → <strong>pode manter em aberto</strong>, com próxima atividade agendada. É uma conexão em curso, não uma perda.</li>
-    <li><strong>Sumiu sem avisar</strong> (sem nenhuma justificativa) → <strong>2 semanas + 4 tentativas de contato sem retorno</strong> = registrar como Lost.</li>
-  </ul>
-</div>
-<div class="reabertura"><strong>Ação de Reabertura:</strong> Criar atividade de prospecção para <strong>3 meses</strong>. Ao reabrir: criar <strong>novo negócio</strong> (canal: Outbound).</div>
-</div></div>
 
 <!-- ===================== FUNIL DE CONSCIÊNCIA ===================== -->
 <h2 class="section-title" id="funil-consciencia">Funil de Consciência</h2>
@@ -2089,6 +2495,18 @@ Esse tipo de interferência chegou a aparecer em algum empreendimento da [Empres
   <div style="background:var(--cinza); border-left:4px solid var(--preto); padding:11px 14px; border-radius:6px; font-size:13px;"><strong>CRM</strong> - <span style="font-weight:400;">Sistema de gestão de relacionamento com clientes onde o SDR registra interações, negócios e atividades (Pipedrive, no caso da Otus).</span></div>
   <div style="background:var(--cinza); border-left:4px solid var(--preto); padding:11px 14px; border-radius:6px; font-size:13px;"><strong>Ticket Médio / LTV</strong> - <span style="font-weight:400;">Ticket médio: valor médio de um contrato. LTV (Lifetime Value): valor total que um cliente gera ao longo do relacionamento com a Otus.</span></div>
   <div style="background:var(--cinza); border-left:4px solid var(--preto); padding:11px 14px; border-radius:6px; font-size:13px;"><strong>Decisor / Influenciador</strong> - <span style="font-weight:400;">Decisor: quem aprova/assina o contrato. Influenciador: participa do processo e pode recomendar ou barrar a contratação, mas não decide sozinho.</span></div>
+  <div style="background:var(--cinza); border-left:4px solid var(--preto); padding:11px 14px; border-radius:6px; font-size:13px;"><strong>Conta</strong> - <span style="font-weight:400;">A empresa ou o grupo econômico. Filiais, SPEs e empresas do mesmo grupo são uma conta só.</span></div>
+  <div style="background:var(--cinza); border-left:4px solid var(--preto); padding:11px 14px; border-radius:6px; font-size:13px;"><strong>Pool</strong> - <span style="font-weight:400;">Contas livres para prospecção: sem negócio aberto, fora de nutrição e de quarentena, que não são clientes ativos.</span></div>
+  <div style="background:var(--cinza); border-left:4px solid var(--preto); padding:11px 14px; border-radius:6px; font-size:13px;"><strong>Reserva</strong> - <span style="font-weight:400;">Negócio aberto em Novos Clientes, de Entrada a Descoberta agendada, em nome da pré-venda. Limite de 100 contas.</span></div>
+  <div style="background:var(--cinza); border-left:4px solid var(--preto); padding:11px 14px; border-radius:6px; font-size:13px;"><strong>Atividade válida</strong> - <span style="font-weight:400;">Ligação, e-mail, LinkedIn, WhatsApp ou reunião feita pelo dono da conta, concluída e vinculada ao negócio.</span></div>
+  <div style="background:var(--cinza); border-left:4px solid var(--preto); padding:11px 14px; border-radius:6px; font-size:13px;"><strong>Nutrição</strong> - <span style="font-weight:400;">Período após uma perda por timing em que a conta continua com quem a trabalhava: 90 dias, até 180.</span></div>
+  <div style="background:var(--cinza); border-left:4px solid var(--preto); padding:11px 14px; border-radius:6px; font-size:13px;"><strong>Quarentena</strong> - <span style="font-weight:400;">Período após uma perda em que ninguém prospecta a conta: 90 dias (sem resposta, marketing nutre) ou 180 dias (concorrente e afins).</span></div>
+  <div style="background:var(--cinza); border-left:4px solid var(--preto); padding:11px 14px; border-radius:6px; font-size:13px;"><strong>Tier</strong> - <span style="font-weight:400;">Prioridade da conta nas listas semanais (A, B ou C), pelo fit de ICP e pelo decisor com WhatsApp.</span></div>
+  <div style="background:var(--cinza); border-left:4px solid var(--preto); padding:11px 14px; border-radius:6px; font-size:13px;"><strong>Persona</strong> - <span style="font-weight:400;">Estratégica (diretoria e sócios), tática (gerência e coordenação) ou operacional (analistas e engenheiros).</span></div>
+  <div style="background:var(--cinza); border-left:4px solid var(--preto); padding:11px 14px; border-radius:6px; font-size:13px;"><strong>VGV</strong> - <span style="font-weight:400;">Valor geral de vendas: quanto o empreendimento fatura somando a venda de todas as unidades.</span></div>
+  <div style="background:var(--cinza); border-left:4px solid var(--preto); padding:11px 14px; border-radius:6px; font-size:13px;"><strong>RI</strong> - <span style="font-weight:400;">Registro de incorporação, obtido após a aprovação na prefeitura; autoriza a venda das unidades.</span></div>
+  <div style="background:var(--cinza); border-left:4px solid var(--preto); padding:11px 14px; border-radius:6px; font-size:13px;"><strong>Permuta</strong> - <span style="font-weight:400;">Pagamento do terreno com unidades do próprio empreendimento.</span></div>
+  <div style="background:var(--cinza); border-left:4px solid var(--preto); padding:11px 14px; border-radius:6px; font-size:13px;"><strong>Terrenista</strong> - <span style="font-weight:400;">Corretor ou dono de terreno que oferece o terreno às incorporadoras.</span></div>
 </div>
 
 <br>
